@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-11-30",
  "proveedores": {
   "bch": {
    "nombre": "Banco de Chile",
@@ -23,7 +23,7 @@
    "nombre": "Copec Pay",
    "color": "cop",
    "fuente": "https://copecpay.cl/",
-   "ultima_actualizacion_ok": "2026-11-16"
+   "ultima_actualizacion_ok": "2026-11-30"
   },
   "ent": {
    "nombre": "Entel",
@@ -350,7 +350,7 @@
    "categoria": "viajes",
    "descuento": "hasta 25%",
    "descuento_valor": 25,
-   "detalle": "Hasta 25% de descuento en hoteles ALL Accor (ibis, Pullman, Novotel, Mercure).",
+   "detalle": "Hasta 25% de descuento en hoteles ibis, Pullman, Novotel y Mercure con código Full Copec.",
    "dias": [
     0,
     1,
@@ -360,7 +360,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -370,8 +370,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -382,7 +382,7 @@
    "categoria": "viajes",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "30% de descuento en arriendo de autos para clientes Full Copec.",
+   "detalle": "30% de descuento en arriendo de autos obteniendo código Full Copec.",
    "dias": [
     0,
     1,
@@ -392,7 +392,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -402,8 +402,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -414,7 +414,7 @@
    "categoria": "compras",
    "descuento": "15%",
    "descuento_valor": 15,
-   "detalle": "15% de descuento en envío de encomiendas.",
+   "detalle": "15% de descuento en envío de encomiendas con código Full Copec.",
    "dias": [
     0,
     1,
@@ -424,7 +424,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -434,8 +434,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -458,7 +458,7 @@
    ],
    "tarjetas": "Copec Pay",
    "tope": null,
-   "canal": null,
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -488,8 +488,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -521,8 +521,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -548,11 +548,11 @@
    "cadena": true,
    "ubicaciones": [],
    "vigencia_hasta": null,
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-30",
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper",
    "direcciones": []
@@ -579,8 +579,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -590,7 +590,7 @@
    "categoria": "bencina",
    "descuento": "$10/L",
    "descuento_valor": null,
-   "detalle": "Descuento de $10 por litro en cargas de combustible realizadas en estaciones Copec pagando con la cuenta digital desde la app Copec.",
+   "detalle": "Descuento por litro en combustible todos los días pagando con tu cuenta digital desde la app Copec.",
    "dias": [
     0,
     1,
@@ -600,18 +600,18 @@
     5,
     6
    ],
-   "tarjetas": "Cuenta Copec Pay / App Copec",
+   "tarjetas": "Cuenta digital Copec Pay",
    "tope": null,
-   "canal": "Presencial",
+   "canal": "App",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
    "vigencia_hasta": null,
-   "fuente": "https://copecpay.cl/",
+   "fuente": "https://ww2.copec.cl/personas/promociones",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -643,8 +643,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -658,7 +658,7 @@
    "dias": [
     0
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -668,8 +668,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -680,7 +680,7 @@
    "categoria": "entre",
    "descuento": "20 jugadas gratis",
    "descuento_valor": null,
-   "detalle": "Carga o recarga $22.000 y lleva 20 jugadas gratis.",
+   "detalle": "Carga o recarga $22.000 y lleva 20 jugadas gratis para socios Full Copec.",
    "dias": [
     0,
     1,
@@ -690,7 +690,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Presencial",
    "cadena": true,
@@ -700,8 +700,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -712,7 +712,7 @@
    "categoria": "compras",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "25% de descuento al momento de contratar un servicio.",
+   "detalle": "Clientes Full tienen 25% de descuento al momento de contratar un servicio.",
    "dias": [
     0,
     1,
@@ -722,7 +722,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -732,8 +732,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -765,8 +765,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -792,12 +792,12 @@
    "cadena": false,
    "ubicaciones": [],
    "vigencia_hasta": null,
-   "verificado": "2026-11-16",
+   "verificado": null,
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-04",
    "ultimo_visto": "2026-11-16",
-   "ausencias": 0,
+   "ausencias": 1,
    "origen": "scraper",
    "direcciones": []
   },
@@ -829,8 +829,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -840,7 +840,7 @@
    "categoria": "viajes",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "25% de descuento en el total de la estadía a través de reservas en la web.",
+   "detalle": "25% de descuento en el total de estadía a través de reservas en la web.",
    "dias": [
     0,
     1,
@@ -850,7 +850,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -860,8 +860,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -872,7 +872,7 @@
    "categoria": "compras",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento en compras de supermercado pagando con Copec Pay.",
+   "detalle": "20% off en compras de supermercado pagando con Copec Pay.",
    "dias": [
     0,
     1,
@@ -882,7 +882,7 @@
     5,
     6
    ],
-   "tarjetas": "Copec Pay",
+   "tarjetas": "Copec Pay Mastercard",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -892,8 +892,8 @@
    "fuente": "https://copecpay.cl/",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -925,8 +925,8 @@
    "estado": "activo",
    "primer_visto": "2026-10-12",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -967,7 +967,7 @@
    "categoria": "viajes",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "30% de descuento en arriendo de auto y cupón de $50/L de descuento en combustible.",
+   "detalle": "30% de descuento en tu próximo arriendo de auto y cupón de $50/lt de descuento en combustible para socios Full Copec.",
    "dias": [
     0,
     1,
@@ -977,7 +977,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -987,8 +987,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1020,8 +1020,8 @@
    "estado": "activo",
    "primer_visto": "2026-10-12",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -1031,7 +1031,7 @@
    "categoria": "compras",
    "descuento": "hasta 15%",
    "descuento_valor": 15,
-   "detalle": "Obtén hasta un 15% de descuento en tu cambio de casa.",
+   "detalle": "Hasta un 15% de descuento en tu cambio de casa con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1041,7 +1041,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -1051,8 +1051,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1060,10 +1060,10 @@
    "id": "cop-nutrisco-diario",
    "proveedor": "cop",
    "comercio": "Nutrisco",
-   "categoria": "compras",
+   "categoria": "comida",
    "descuento": "hasta 20%",
    "descuento_valor": 20,
-   "detalle": "Hasta un 20% de descuento en tu pedido en compras en nutriscomarket.cl pagando con tu Copec Pay.",
+   "detalle": "Hasta un 20% de descuento en pedidos en compras en nutriscomarket.cl pagando con Copec Pay.",
    "dias": [
     0,
     1,
@@ -1083,8 +1083,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1115,8 +1115,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1124,10 +1124,10 @@
    "id": "cop-papa-johns-diario",
    "proveedor": "cop",
    "comercio": "Papa Johns",
-   "categoria": "comida",
+   "categoria": "rest",
    "descuento": "40%",
    "descuento_valor": 40,
-   "detalle": "Descuento del 40% en pizzas pagando con Copec Pay.",
+   "detalle": "40% de descuento en tus pizzas favoritas pagando con Copec Pay.",
    "dias": [
     0,
     1,
@@ -1137,7 +1137,7 @@
     5,
     6
    ],
-   "tarjetas": "Copec Pay",
+   "tarjetas": "Copec Pay Mastercard",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -1147,19 +1147,19 @@
    "fuente": "https://copecpay.cl/",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
   {
    "id": "cop-parking-express-diario",
    "proveedor": "cop",
-   "comercio": "Parking express",
+   "comercio": "Parking Express",
    "categoria": "viajes",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "25% de descuento en las reservas de estacionamiento.",
+   "detalle": "25% de descuento en reservas de estacionamiento con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1169,7 +1169,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -1179,8 +1179,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1191,7 +1191,7 @@
    "categoria": "viajes",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "25% de descuento en las reservas de estacionamiento.",
+   "detalle": "25% de descuento en reservas de estacionamiento con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1201,7 +1201,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -1211,8 +1211,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1220,10 +1220,10 @@
    "id": "cop-petrizzio-diario",
    "proveedor": "cop",
    "comercio": "PETRIZZIO",
-   "categoria": "compras",
+   "categoria": "salud",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento en toda la web www.petrizzio.cl.",
+   "detalle": "20% de descuento en toda la web www.petrizzio.cl con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1233,7 +1233,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -1243,8 +1243,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1252,14 +1252,14 @@
    "id": "cop-pichara-3",
    "proveedor": "cop",
    "comercio": "Pichara",
-   "categoria": "compras",
+   "categoria": "salud",
    "descuento": "20%",
    "descuento_valor": 20,
    "detalle": "20% de descuento los días jueves en toda la web www.pichara.cl.",
    "dias": [
     3
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -1269,8 +1269,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1301,8 +1301,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1323,7 +1323,7 @@
     5,
     6
    ],
-   "tarjetas": "Copec Pay",
+   "tarjetas": "Copec Pay Mastercard",
    "tope": null,
    "canal": "App",
    "cadena": false,
@@ -1333,8 +1333,8 @@
    "fuente": "https://copecpay.cl/",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1366,8 +1366,8 @@
    "estado": "activo",
    "primer_visto": "2026-10-12",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -1398,8 +1398,8 @@
    "estado": "activo",
    "primer_visto": "2026-10-12",
    "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -1421,7 +1421,7 @@
    ],
    "tarjetas": "Copec Pay",
    "tope": null,
-   "canal": null,
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -1429,8 +1429,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1453,7 +1453,7 @@
    ],
    "tarjetas": "Copec Pay",
    "tope": null,
-   "canal": null,
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -1461,8 +1461,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1473,7 +1473,7 @@
    "categoria": "viajes",
    "descuento": "10%",
    "descuento_valor": 10,
-   "detalle": "10% de descuento en reservas de traslados.",
+   "detalle": "10% de descuento en reservas de traslados con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1483,7 +1483,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -1493,8 +1493,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1505,7 +1505,7 @@
    "categoria": "viajes",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento en tus compras para clientes Full Copec.",
+   "detalle": "20% de descuento en compras con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1515,7 +1515,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": false,
@@ -1525,8 +1525,8 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1537,7 +1537,7 @@
    "categoria": "viajes",
    "descuento": "15%",
    "descuento_valor": 15,
-   "detalle": "15% de descuento en la compra de pasajes.",
+   "detalle": "15% de descuento en la compra de pasajes con código Full Copec.",
    "dias": [
     0,
     1,
@@ -1547,7 +1547,7 @@
     5,
     6
    ],
-   "tarjetas": "App Copec / Full Copec",
+   "tarjetas": "Full Copec",
    "tope": null,
    "canal": "Online",
    "cadena": true,
@@ -1557,8 +1557,40 @@
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-16",
-   "verificado": "2026-11-16",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
+   "ausencias": 0,
+   "origen": "scraper"
+  },
+  {
+   "id": "cop-yogen-fruz-diario",
+   "proveedor": "cop",
+   "comercio": "Yogen Früz",
+   "categoria": "rest",
+   "descuento": "35%",
+   "descuento_valor": 35,
+   "detalle": "35% de descuento en helado Yogen Früz para socios Full Copec.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Full Copec",
+   "tope": null,
+   "canal": "Presencial",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.fullcopec.cl/otros-beneficios",
+   "estado": "activo",
+   "primer_visto": "2026-11-30",
+   "ultimo_visto": "2026-11-30",
+   "verificado": "2026-11-30",
    "ausencias": 0,
    "origen": "scraper"
   },

@@ -1,29 +1,29 @@
 {
  "proveedores": {
   "bch": {
-   "fallas_consecutivas": 8,
+   "fallas_consecutivas": 9,
    "ultimo_error": "solo 0 beneficios (mínimo 3)"
   },
   "san": {
-   "fallas_consecutivas": 3,
+   "fallas_consecutivas": 4,
    "ultimo_error": "ninguna página descargó (https://banco.santander.cl/beneficios: HTTP 403; https://banco.santander.cl/beneficios/descuentos-restaurantes: HTTP 403; https://panguiapp.com/bancos/santander: HTTP 402)",
    "ultimo_ok": "2026-11-02"
   },
   "fal": {
-   "fallas_consecutivas": 6,
-   "ultimo_error": "cayó de 32 a 7 beneficios; se conservan los datos anteriores",
+   "fallas_consecutivas": 7,
+   "ultimo_error": "cayó de 32 a 10 beneficios; se conservan los datos anteriores",
    "ultimo_ok": "2026-10-12"
   },
   "cop": {
-   "fallas_consecutivas": 1,
-   "ultimo_error": "ReadTimeout: The read operation timed out",
-   "ultimo_ok": "2026-11-16"
+   "fallas_consecutivas": 0,
+   "ultimo_error": null,
+   "ultimo_ok": "2026-11-30"
   },
   "ent": {
-   "fallas_consecutivas": 1,
+   "fallas_consecutivas": 2,
    "ultimo_error": "ReadTimeout: The read operation timed out",
    "ultimo_ok": "2026-11-16"
   }
  },
- "ultima_corrida": "2026-11-23"
+ "ultima_corrida": "2026-11-30"
 }
