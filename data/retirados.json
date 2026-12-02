@@ -1,6 +1,1053 @@
 {
  "beneficios": [
   {
+   "id": "cop-cheaf-diario",
+   "proveedor": "cop",
+   "comercio": "Cheaf",
+   "categoria": "comida",
+   "descuento": "25%",
+   "descuento_valor": 25,
+   "detalle": "25% de descuento en tu primera compra en Cheaf para nuevos usuarios.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "App Copec / Full Copec",
+   "tope": null,
+   "canal": "App",
+   "cadena": false,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.fullcopec.cl/otros-beneficios",
+   "estado": "retirado",
+   "primer_visto": "2026-11-16",
+   "ultimo_visto": "2026-11-16",
+   "verificado": null,
+   "ausencias": 2,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "ya no aparece en la fuente"
+  },
+  {
+   "id": "cop-copec-pay-diario",
+   "proveedor": "cop",
+   "comercio": "Copec Pay",
+   "categoria": "finanzas",
+   "descuento": "hasta 6% anual",
+   "descuento_valor": 6,
+   "detalle": "Genera ganancias diarias de hasta un 6% anual con el dinero mantenido en tu cuenta digital Copec Pay.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Cuenta Copec Pay",
+   "tope": null,
+   "canal": "App",
+   "cadena": false,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://copecpay.cl/",
+   "estado": "retirado",
+   "primer_visto": "2026-11-16",
+   "ultimo_visto": "2026-11-16",
+   "verificado": null,
+   "ausencias": 2,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "ya no aparece en la fuente"
+  },
+  {
+   "id": "cop-kidzania-diario",
+   "proveedor": "cop",
+   "comercio": "KidZania",
+   "categoria": "entre",
+   "descuento": "20%",
+   "descuento_valor": 20,
+   "detalle": "20% de descuento para clientes Full Copec.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "App Copec / Full Copec",
+   "tope": null,
+   "canal": "Presencial",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.fullcopec.cl/otros-beneficios",
+   "estado": "retirado",
+   "primer_visto": "2026-11-16",
+   "ultimo_visto": "2026-11-16",
+   "verificado": null,
+   "ausencias": 2,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "ya no aparece en la fuente"
+  },
+  {
+   "id": "cop-la-barra-diario",
+   "proveedor": "cop",
+   "comercio": "La Barra",
+   "categoria": "compras",
+   "descuento": "$5.000",
+   "descuento_valor": null,
+   "detalle": "$5.000 de descuento en compras en labarra.cl para clientes Full Copec.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "App Copec / Full Copec",
+   "tope": null,
+   "canal": "Online",
+   "cadena": false,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.fullcopec.cl/otros-beneficios",
+   "estado": "retirado",
+   "primer_visto": "2026-11-16",
+   "ultimo_visto": "2026-11-16",
+   "verificado": null,
+   "ausencias": 2,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "ya no aparece en la fuente"
+  },
+  {
+   "id": "cop-mr-sushi-diario",
+   "proveedor": "cop",
+   "comercio": "Mr Sushi",
+   "categoria": "rest",
+   "descuento": "30%",
+   "descuento_valor": 30,
+   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Copec Pay",
+   "tope": null,
+   "canal": null,
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.fullcopec.cl/otros-beneficios",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-16",
+   "verificado": null,
+   "ausencias": 2,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "ya no aparece en la fuente"
+  },
+  {
+   "id": "san-alma-salud-chile-012345",
+   "proveedor": "san",
+   "comercio": "Alma Salud Chile",
+   "categoria": "salud",
+   "descuento": "hasta 40%",
+   "descuento_valor": 40,
+   "detalle": "Hasta 40% en tratamientos estéticos corporales de 10 sesiones, 10% a 20% en masajes y otros servicios. Válido presencial de lunes a sábado.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tarjetas": "Tarjetas de Crédito y Débito Santander",
+   "tope": null,
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Los ilanes 86, torre B, oficina 817, Las Condes"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-aquality-1",
+   "proveedor": "san",
+   "comercio": "Aquality",
+   "categoria": "compras",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en www.aqualitysoluciones.cl los martes ingresando los primeros 6 dígitos. Acumula 1 milla LATAM Pass adicional del 1 al 7 de cada mes. Despacho en RM, retiro en Chicureo y Concón.",
+   "dias": [
+    1
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+   "tope": "$100.000",
+   "canal": "Online",
+   "cadena": false,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-argentum-5",
+   "proveedor": "san",
+   "comercio": "Argentum",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local. No acumulable a otras promociones.",
+   "dias": [
+    5
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-barrica-94-4",
+   "proveedor": "san",
+   "comercio": "Barrica 94",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido para consumo en local los viernes. Solicitar descuento al pagar. Excluye propinas, menús y happy hours.",
+   "dias": [
+    4
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. José Alcalde Délano 10533, Lo Barnechea"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. José Alcalde Délano 10533",
+     "direccion": "Ko Asian Kitchen, 10533, Avenida José Alcalde Délano, Condominio San Rafael 6, Lo Barnechea, Santiago, Provincia de Santiago",
+     "lat": -33.356701,
+     "lng": -70.539785,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-bloody-mary-1",
+   "proveedor": "san",
+   "comercio": "Bloody Mary",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local los martes. No acumulable a otras promociones.",
+   "dias": [
+    1
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Alonso de Cordova 3854, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Alonso de Cordova 3854",
+     "direccion": "3854, Alonso de Córdova, Lo Castillo, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.402212,
+     "lng": -70.592149,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-26",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-cascade-bistro-3",
+   "proveedor": "san",
+   "comercio": "Cascade Bistró",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido para compras en local. No acumulable a otras promociones.",
+   "dias": [
+    3
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Costanera Sur S.J.E. de Balaguer 6400 local 8, Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-centro-de-estetica-nuelite-01234",
+   "proveedor": "san",
+   "comercio": "Centro de estética Nuelite",
+   "categoria": "salud",
+   "descuento": "30%",
+   "descuento_valor": 30,
+   "detalle": "Válido en local de lunes a viernes en masajes y radiofrecuencia/ultrasonido facial y corporal. Excluye Emsculpt Neo.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tarjetas": "Tarjetas de Crédito y Débito Santander",
+   "tope": null,
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. San Josemaría Escrivá de Balaguer 13105 Oficina 1007, Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-chiuso-0",
+   "proveedor": "san",
+   "comercio": "Chiuso",
+   "categoria": "rest",
+   "descuento": "50%",
+   "descuento_valor": 50,
+   "detalle": "Válido para consumo en local. Se excluyen propinas, menús y happy hours. No acumulable con otras promociones.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander American Express",
+   "tope": "$50.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. Nueva Costanera 3835, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. Nueva Costanera 3835",
+     "direccion": "Japón, 3835, Avenida Nueva Costanera, Lo Castillo, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.399498,
+     "lng": -70.597626,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-cosecha-del-mar-4",
+   "proveedor": "san",
+   "comercio": "Cosecha del Mar",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local los viernes pagando con tarjeta física. Tope de descuento mensual. No acumulable.",
+   "dias": [
+    4
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. La Dehesa 2035, Lo Barnechea",
+    "Decher 161, Puerto Varas"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. La Dehesa 2035",
+     "direccion": "Caramleo Jugueteria, 2035, Avenida La Dehesa, Strip Center El Rodeo, La Dehesa, Lo Barnechea, Santiago, Provincia de Santiago",
+     "lat": -33.35219,
+     "lng": -70.518237,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-do-sushi-6",
+   "proveedor": "san",
+   "comercio": "Do Sushi",
+   "categoria": "rest",
+   "descuento": "50%",
+   "descuento_valor": 50,
+   "detalle": "Válido para consumo en local pidiendo el descuento al momento de pagar.",
+   "dias": [
+    6
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander American Express",
+   "tope": "$50.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Suecia 0155, local 102, Providencia"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-don-carlos-6",
+   "proveedor": "san",
+   "comercio": "Don Carlos",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido para consumo en local pidiendo el descuento al pagar. Se excluyen propinas, menús y happy hours. No acumulable.",
+   "dias": [
+    6
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Isidora Goyenechea 2895, Las Condes"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Isidora Goyenechea 2895",
+     "direccion": "Don Carlos, 2895, Isidora Goyenechea, Sanhattan, Las Condes, Santiago, Provincia de Santiago",
+     "lat": -33.414159,
+     "lng": -70.601787,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-dulceria-bonappetit-0",
+   "proveedor": "san",
+   "comercio": "Dulcería Bonappetit",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido para consumo en local. Se excluyen propinas, menús y happy hours. No acumulable.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. José Alcalde Délano 10.682. Local 12, Paseo las Pataguas, Lo Barnechea"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-el-mundo-del-vino-0",
+   "proveedor": "san",
+   "comercio": "El Mundo del Vino",
+   "categoria": "compras",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local y www.elmundodelvino.cl los lunes en viñas seleccionadas, ingresando los primeros 6 dígitos de la tarjeta.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+   "tope": "$100.000",
+   "canal": "Presencial y Online",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-estacion-tropera-5",
+   "proveedor": "san",
+   "comercio": "Estación Tropera",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local y online con retiro en tienda. No acumulable con otras promociones.",
+   "dias": [
+    5
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial y Online",
+   "cadena": false,
+   "direcciones": [
+    "Av. Vitacura 3285, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. Vitacura 3285",
+     "direccion": "3285, Avenida Vitacura, Naciones Unidas, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.406532,
+     "lng": -70.598628,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-figurella-diario",
+   "proveedor": "san",
+   "comercio": "Figurella",
+   "categoria": "salud",
+   "descuento": "45%",
+   "descuento_valor": 45,
+   "detalle": "Válido en sucursales en programas Figurella Transformación y Figurella Activación. No acumulable con otras promociones.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Tarjetas de Crédito y Débito Santander",
+   "tope": null,
+   "canal": "Presencial",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Figurella",
+     "direccion": "Avenida Cristóbal Colón",
+     "lat": -33.419434,
+     "lng": -70.573486,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-la-sociedad-4",
+   "proveedor": "san",
+   "comercio": "La Sociedad",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local. No acumulable con otras promociones.",
+   "dias": [
+    4
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. La Dehesa 1500, Lo Barnechea"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. La Dehesa 1500",
+     "direccion": "Teatro Zoco, 1500, Avenida La Dehesa, La Dehesa, Lo Barnechea, Santiago, Provincia de Santiago",
+     "lat": -33.357999,
+     "lng": -70.517931,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-naoki-0",
+   "proveedor": "san",
+   "comercio": "Naoki",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido para consumo en local los lunes. Excluye propinas, menús y happy hours. No acumulable.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjeta de Crédito WorldMember Limited Santander",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. Vitacura 3875, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. Vitacura 3875",
+     "direccion": "Avenida Vitacura, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.38136,
+     "lng": -70.544959,
+     "aprox": true
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-olivia-trattoria-5",
+   "proveedor": "san",
+   "comercio": "Olivia Trattoria",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local. No acumulable a otras promociones.",
+   "dias": [
+    5
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Oconnell 165, Las Condes"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-pedidosya-market-diario",
+   "proveedor": "san",
+   "comercio": "PedidosYa Market",
+   "categoria": "comida",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido online con cupón STNDER1026. Un cupón por usuario mensual. No acumulable.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Tarjetas Crédito Santander",
+   "tope": "$10.000",
+   "canal": "Online",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-piegari-2",
+   "proveedor": "san",
+   "comercio": "Piegari",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido para consumo en local los miércoles. Solicitar al pagar. Excluye propinas, menús y happy hours.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander LATAM Pass",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Nueva Costanera 4092, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Nueva Costanera 4092",
+     "direccion": "Cumaru, 4092, Avenida Nueva Costanera, Lo Castillo, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.395259,
+     "lng": -70.59761,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-pristino-5",
+   "proveedor": "san",
+   "comercio": "Prístino",
+   "categoria": "rest",
+   "descuento": "50%",
+   "descuento_valor": 50,
+   "detalle": "Válido en local para preparaciones chilenas gourmet. No acumulable con otras promociones.",
+   "dias": [
+    5
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander American Express",
+   "tope": "$50.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "El Coihue 3807, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "El Coihue 3807",
+     "direccion": "3807, El Coihue, Lo Castillo, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.401753,
+     "lng": -70.592225,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-santa-brasa-1",
+   "proveedor": "san",
+   "comercio": "Santa Brasa",
+   "categoria": "rest",
+   "descuento": "50%",
+   "descuento_valor": 50,
+   "detalle": "Válido para consumo en local. No acumulable con otras promociones.",
+   "dias": [
+    1
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander American Express",
+   "tope": "$50.000",
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Alonso de Córdova 4260, Vitacura"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Alonso de Córdova 4260",
+     "direccion": "Santa Brasa, 4260, Alonso de Córdova, Lo Castillo, Vitacura, Santiago, Provincia de Santiago",
+     "lat": -33.403112,
+     "lng": -70.588529,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-sicily-3",
+   "proveedor": "san",
+   "comercio": "Sicily",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido en local los jueves mostrando y pagando con la tarjeta. No aplica sobre productos ya rebajados.",
+   "dias": [
+    3
+   ],
+   "tarjetas": "Tarjetas de Crédito WorldMember Limited Santander Latam Pass",
+   "tope": "$100.000",
+   "canal": "Presencial",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Sicily",
+     "direccion": "Alonso de Córdova 4226, Vitacura",
+     "lat": -33.40294,
+     "lng": -70.589198,
+     "aprox": false
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-01",
+   "ultimo_visto": "2026-11-01",
+   "verificado": null,
+   "ausencias": 1,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-vapiano-13",
+   "proveedor": "san",
+   "comercio": "Vapiano",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Válido presencial. No acumulable con otras promociones.",
+   "dias": [
+    1,
+    3
+   ],
+   "tarjetas": "Tarjetas de Crédito y Débito Santander",
+   "tope": "$40.000",
+   "canal": "Presencial",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-11-02",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
+   "id": "san-zapping-sport-center-diario",
+   "proveedor": "san",
+   "comercio": "Zapping Sport Center",
+   "categoria": "entre",
+   "descuento": "2x1",
+   "descuento_valor": null,
+   "detalle": "Mostrando tus tarjetas accedes a lockers gratis, préstamo de pala de pádel, vuelta extra en karting, happy hour 2x1 en alcoholes (18:00 a 20:00) y combo burger a $9.500.",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Tarjetas de Crédito Santander",
+   "tope": null,
+   "canal": "Presencial",
+   "cadena": false,
+   "direcciones": [
+    "Av. Pdte. Kennedy 9351, Las Condes"
+   ],
+   "ubicaciones": [
+    {
+     "nombre": "Av. Pdte. Kennedy 9351",
+     "direccion": "Avenida Las Condes / esq. Av. Pdte. Kennedy, Avenida Las Condes, Estoril, Las Condes, Santiago, Provincia de Santiago",
+     "lat": -33.387019,
+     "lng": -70.538324,
+     "aprox": true
+    }
+   ],
+   "vigencia_hasta": "2026-11-30",
+   "fuente": "https://panguiapp.com/bancos/santander",
+   "estado": "retirado",
+   "primer_visto": "2026-10-12",
+   "ultimo_visto": "2026-11-02",
+   "verificado": "2026-11-02",
+   "ausencias": 0,
+   "origen": "scraper",
+   "retirado": "2026-12-02",
+   "motivo_baja": "venció el 2026-11-30"
+  },
+  {
    "id": "ent-euro-rent-a-car-diario",
    "proveedor": "ent",
    "comercio": "Euro Rent a Car",
