@@ -1,29 +1,29 @@
 {
  "proveedores": {
   "bch": {
-   "fallas_consecutivas": 10,
-   "ultimo_error": "solo 0 beneficios (mínimo 3)"
+   "fallas_consecutivas": 11,
+   "ultimo_error": "ReadTimeout: The read operation timed out"
   },
   "san": {
-   "fallas_consecutivas": 5,
-   "ultimo_error": "ninguna página descargó (https://banco.santander.cl/beneficios: HTTP 403; https://banco.santander.cl/beneficios/descuentos-restaurantes: HTTP 403; https://panguiapp.com/bancos/santander: HTTP 402)",
+   "fallas_consecutivas": 6,
+   "ultimo_error": "ninguna página descargó (https://banco.santander.cl/beneficios: HTTP 403; https://banco.santander.cl/beneficios/descuentos-restaurantes: HTTP 403; https://panguiapp.com/bancos/santander: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://panguiapp.com/bancos/santander\nCall log:\n  - navigating to \"https://panguiapp.com/bancos/santander\", waiting until \"domcontentloaded\"\n)",
    "ultimo_ok": "2026-11-02"
   },
   "fal": {
-   "fallas_consecutivas": 8,
-   "ultimo_error": "ninguna página descargó (https://www.bancofalabella.cl/descuentos: HTTP 522; https://www.bancofalabella.cl/cuponeras: Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.bancofalabella.cl/cuponeras\nCall log:\n  - navigating to \"https://www.bancofalabella.cl/cuponeras\", waiting until \"domcontentloaded\"\n)",
+   "fallas_consecutivas": 9,
+   "ultimo_error": "ReadTimeout: The read operation timed out",
    "ultimo_ok": "2026-10-12"
   },
   "cop": {
-   "fallas_consecutivas": 0,
-   "ultimo_error": null,
+   "fallas_consecutivas": 1,
+   "ultimo_error": "JSONDecodeError: Expecting ',' delimiter: line 610 column 6 (char 18865)",
    "ultimo_ok": "2026-12-02"
   },
   "ent": {
-   "fallas_consecutivas": 0,
-   "ultimo_error": null,
+   "fallas_consecutivas": 1,
+   "ultimo_error": "ReadTimeout: The read operation timed out",
    "ultimo_ok": "2026-12-02"
   }
  },
- "ultima_corrida": "2026-12-02"
+ "ultima_corrida": "2026-12-07"
 }
