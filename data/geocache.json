@@ -346,7 +346,7 @@
   ]
  },
  "places:barrio chick'en": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:barrio chicken": {
@@ -354,7 +354,7 @@
   "r": []
  },
  "places:bianco latte": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:biancolatte": {
@@ -362,7 +362,7 @@
   "r": []
  },
  "places:boost": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:buffalo waffles": {
@@ -396,11 +396,11 @@
   "r": []
  },
  "places:caffe pascucci": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:carnes a punto": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:castaño": {
@@ -516,7 +516,7 @@
   ]
  },
  "places:churromania": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:cinemark": {
@@ -629,7 +629,7 @@
   ]
  },
  "places:domino's pizza": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:dominos pizza": {
@@ -637,7 +637,7 @@
   "r": []
  },
  "places:dulcentorno": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:dunkin": {
@@ -742,8 +742,86 @@
   "r": []
  },
  "places:emporio la rosa": {
-  "fecha": "2026-10-12",
-  "r": []
+  "fecha": "2026-12-15",
+  "r": [
+   {
+    "aprox": false,
+    "direccion": "Merced 291, Santiago",
+    "lat": -33.436951,
+    "lng": -70.640698,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "La Reina",
+    "lat": -33.439037,
+    "lng": -70.556823,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Emporio La Rosa",
+    "lat": -33.455101,
+    "lng": -70.593004,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Emporio la Rosa",
+    "lat": -33.4222,
+    "lng": -70.611319,
+    "nombre": "Emporio la Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Llano Subercaseaux 3519",
+    "lat": -33.486067,
+    "lng": -70.651643,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Emporio La Rosa",
+    "lat": -33.41171,
+    "lng": -70.579503,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Américo Vespucio 1737, Huechuraba",
+    "lat": -33.365897,
+    "lng": -70.678702,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Padre Hurtado Sur 875, Las Condes",
+    "lat": -33.414841,
+    "lng": -70.540339,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Armando Cortínez Oriente 1704, Pudahuel",
+    "lat": -33.396926,
+    "lng": -70.791616,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida La Dehesa 1445, Lo Barnechea",
+    "lat": -33.357588,
+    "lng": -70.514525,
+    "nombre": "Emporio La Rosa"
+   },
+   {
+    "aprox": false,
+    "direccion": "Las Condes",
+    "lat": -33.403177,
+    "lng": -70.574888,
+    "nombre": "Emporio La Rosa"
+   }
+  ]
  },
  "places:entel": {
   "fecha": "2026-10-05",
@@ -871,8 +949,93 @@
   "r": []
  },
  "places:happyland": {
-  "fecha": "2026-10-12",
-  "r": []
+  "fecha": "2026-12-15",
+  "r": [
+   {
+    "aprox": false,
+    "direccion": "Avenida Concha y Toro 1149, Puente Alto",
+    "lat": -33.599175,
+    "lng": -70.576245,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Vicuña Mackenna Oriente 7110, La Florida",
+    "lat": -33.517175,
+    "lng": -70.597452,
+    "nombre": "HappyLand"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Bernardo O'Higgins 581",
+    "lat": -33.369034,
+    "lng": -70.729423,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Américo Vespucio 1501",
+    "lat": -33.516997,
+    "lng": -70.716688,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Happyland",
+    "lat": -33.453706,
+    "lng": -70.681979,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Providencia",
+    "lat": -33.418215,
+    "lng": -70.606478,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Américo Vespucio 1737, Huechuraba",
+    "lat": -33.365014,
+    "lng": -70.678723,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "La Reina",
+    "lat": -33.452214,
+    "lng": -70.568539,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Américo Vespucio, Cerrillos",
+    "lat": -33.515745,
+    "lng": -70.716923,
+    "nombre": "Happyland Park"
+   },
+   {
+    "aprox": false,
+    "direccion": "Happyland",
+    "lat": -33.415923,
+    "lng": -70.541113,
+    "nombre": "Happyland"
+   },
+   {
+    "aprox": false,
+    "direccion": "Las Condes",
+    "lat": -33.39033,
+    "lng": -70.546112,
+    "nombre": "Happyland Adventure"
+   },
+   {
+    "aprox": false,
+    "direccion": "Happyland",
+    "lat": -33.569717,
+    "lng": -70.556889,
+    "nombre": "Happyland"
+   }
+  ]
  },
  "places:il mascarpone": {
   "fecha": "2026-10-05",
@@ -883,8 +1046,93 @@
   "r": []
  },
  "places:juan valdez": {
-  "fecha": "2026-10-12",
-  "r": []
+  "fecha": "2026-12-15",
+  "r": [
+   {
+    "aprox": false,
+    "direccion": "Avenida Providencia 1985, Providencia",
+    "lat": -33.424015,
+    "lng": -70.612658,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Isidora Goyenechea 3000, Las Condes",
+    "lat": -33.413939,
+    "lng": -70.598693,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Presidente Kennedy 9001",
+    "lat": -33.390103,
+    "lng": -70.546815,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Rosario Norte 530, Las Condes",
+    "lat": -33.404959,
+    "lng": -70.573194,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida José Alcalde Délano",
+    "lat": -33.35942,
+    "lng": -70.543566,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Jean Mermoz 2150, Pudahuel",
+    "lat": -33.40308,
+    "lng": -70.797513,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Jean Mermoz 2150, Pudahuel",
+    "lat": -33.399679,
+    "lng": -70.796187,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Andrés Bello 2461, Providencia",
+    "lat": -33.418137,
+    "lng": -70.606581,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Independencia 565, Independencia",
+    "lat": -33.423936,
+    "lng": -70.654489,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Juan Valdez Café",
+    "lat": -33.384556,
+    "lng": -70.531571,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Padre Hurtado Sur 875, Las Condes",
+    "lat": -33.415613,
+    "lng": -70.539926,
+    "nombre": "Juan Valdez Café"
+   },
+   {
+    "aprox": false,
+    "direccion": "Avenida Apoquindo 2730, Las Condes",
+    "lat": -33.417562,
+    "lng": -70.601163,
+    "nombre": "Juan Valdez Café"
+   }
+  ]
  },
  "places:just burger": {
   "fecha": "2026-10-12",
@@ -1028,11 +1276,11 @@
   "r": []
  },
  "places:le vice": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:leonidas": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:lippi": {
@@ -1124,7 +1372,7 @@
   "r": []
  },
  "places:mcdonald's": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:melt pizzas": {
@@ -1132,7 +1380,7 @@
   "r": []
  },
  "places:minami sushi": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:miércoles de sabores": {
@@ -1230,11 +1478,26 @@
   "r": []
  },
  "places:rally kart": {
-  "fecha": "2026-10-12",
-  "r": []
+  "fecha": "2026-12-15",
+  "r": [
+   {
+    "aprox": false,
+    "direccion": "Rally Kart",
+    "lat": -33.570825,
+    "lng": -70.55798,
+    "nombre": "Rally Kart"
+   },
+   {
+    "aprox": false,
+    "direccion": "Rally Karting",
+    "lat": -33.331285,
+    "lng": -70.701434,
+    "nombre": "Rally Karting"
+   }
+  ]
  },
  "places:relativo": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:restaurantes platinum": {
@@ -1351,15 +1614,23 @@
   ]
  },
  "places:street wrap": {
-  "fecha": "2026-10-12",
-  "r": []
+  "fecha": "2026-12-15",
+  "r": [
+   {
+    "aprox": false,
+    "direccion": "Catedral 1275",
+    "lat": -33.437674,
+    "lng": -70.655165,
+    "nombre": "Street Wrap"
+   }
+  ]
  },
  "places:sushi ryge": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:takoi": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:tarragona": {
@@ -1534,7 +1805,7 @@
   "r": []
  },
  "places:yogen fruz": {
-  "fecha": "2026-10-12",
+  "fecha": "2026-12-15",
   "r": []
  },
  "places:yogen früz": {

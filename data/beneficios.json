@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-15",
  "proveedores": {
   "bch": {
    "nombre": "Banco de Chile",
@@ -631,7 +631,92 @@
    "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Happyland",
+     "direccion": "Avenida Concha y Toro 1149, Puente Alto",
+     "lat": -33.599175,
+     "lng": -70.576245,
+     "aprox": false
+    },
+    {
+     "nombre": "HappyLand",
+     "direccion": "Avenida Vicuña Mackenna Oriente 7110, La Florida",
+     "lat": -33.517175,
+     "lng": -70.597452,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Avenida Bernardo O'Higgins 581",
+     "lat": -33.369034,
+     "lng": -70.729423,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Avenida Américo Vespucio 1501",
+     "lat": -33.516997,
+     "lng": -70.716688,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Happyland",
+     "lat": -33.453706,
+     "lng": -70.681979,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Providencia",
+     "lat": -33.418215,
+     "lng": -70.606478,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Avenida Américo Vespucio 1737, Huechuraba",
+     "lat": -33.365014,
+     "lng": -70.678723,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "La Reina",
+     "lat": -33.452214,
+     "lng": -70.568539,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland Park",
+     "direccion": "Avenida Américo Vespucio, Cerrillos",
+     "lat": -33.515745,
+     "lng": -70.716923,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Happyland",
+     "lat": -33.415923,
+     "lng": -70.541113,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland Adventure",
+     "direccion": "Las Condes",
+     "lat": -33.39033,
+     "lng": -70.546112,
+     "aprox": false
+    },
+    {
+     "nombre": "Happyland",
+     "direccion": "Happyland",
+     "lat": -33.569717,
+     "lng": -70.556889,
+     "aprox": false
+    }
+   ],
    "vigencia_hasta": null,
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
@@ -1136,7 +1221,22 @@
    "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Rally Kart",
+     "direccion": "Rally Kart",
+     "lat": -33.570825,
+     "lng": -70.55798,
+     "aprox": false
+    },
+    {
+     "nombre": "Rally Karting",
+     "direccion": "Rally Karting",
+     "lat": -33.331285,
+     "lng": -70.701434,
+     "aprox": false
+    }
+   ],
    "vigencia_hasta": null,
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
@@ -1232,7 +1332,15 @@
    "canal": null,
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Street Wrap",
+     "direccion": "Catedral 1275",
+     "lat": -33.437674,
+     "lng": -70.655165,
+     "aprox": false
+    }
+   ],
    "vigencia_hasta": null,
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
@@ -3331,7 +3439,85 @@
    "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Merced 291, Santiago",
+     "lat": -33.436951,
+     "lng": -70.640698,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "La Reina",
+     "lat": -33.439037,
+     "lng": -70.556823,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Emporio La Rosa",
+     "lat": -33.455101,
+     "lng": -70.593004,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio la Rosa",
+     "direccion": "Emporio la Rosa",
+     "lat": -33.4222,
+     "lng": -70.611319,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Llano Subercaseaux 3519",
+     "lat": -33.486067,
+     "lng": -70.651643,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Emporio La Rosa",
+     "lat": -33.41171,
+     "lng": -70.579503,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Avenida Américo Vespucio 1737, Huechuraba",
+     "lat": -33.365897,
+     "lng": -70.678702,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Avenida Padre Hurtado Sur 875, Las Condes",
+     "lat": -33.414841,
+     "lng": -70.540339,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Armando Cortínez Oriente 1704, Pudahuel",
+     "lat": -33.396926,
+     "lng": -70.791616,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Avenida La Dehesa 1445, Lo Barnechea",
+     "lat": -33.357588,
+     "lng": -70.514525,
+     "aprox": false
+    },
+    {
+     "nombre": "Emporio La Rosa",
+     "direccion": "Las Condes",
+     "lat": -33.403177,
+     "lng": -70.574888,
+     "aprox": false
+    }
+   ],
    "vigencia_hasta": null,
    "fuente": "https://www.bancofalabella.cl/descuentos",
    "estado": "activo",
@@ -3411,7 +3597,92 @@
    "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
+   "ubicaciones": [
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida Providencia 1985, Providencia",
+     "lat": -33.424015,
+     "lng": -70.612658,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Isidora Goyenechea 3000, Las Condes",
+     "lat": -33.413939,
+     "lng": -70.598693,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida Presidente Kennedy 9001",
+     "lat": -33.390103,
+     "lng": -70.546815,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Rosario Norte 530, Las Condes",
+     "lat": -33.404959,
+     "lng": -70.573194,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida José Alcalde Délano",
+     "lat": -33.35942,
+     "lng": -70.543566,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Jean Mermoz 2150, Pudahuel",
+     "lat": -33.40308,
+     "lng": -70.797513,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Jean Mermoz 2150, Pudahuel",
+     "lat": -33.399679,
+     "lng": -70.796187,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida Andrés Bello 2461, Providencia",
+     "lat": -33.418137,
+     "lng": -70.606581,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida Independencia 565, Independencia",
+     "lat": -33.423936,
+     "lng": -70.654489,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Juan Valdez Café",
+     "lat": -33.384556,
+     "lng": -70.531571,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida Padre Hurtado Sur 875, Las Condes",
+     "lat": -33.415613,
+     "lng": -70.539926,
+     "aprox": false
+    },
+    {
+     "nombre": "Juan Valdez Café",
+     "direccion": "Avenida Apoquindo 2730, Las Condes",
+     "lat": -33.417562,
+     "lng": -70.601163,
+     "aprox": false
+    }
+   ],
    "vigencia_hasta": null,
    "fuente": "https://www.bancofalabella.cl/descuentos",
    "estado": "activo",
