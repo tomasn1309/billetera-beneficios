@@ -1,0 +1,56 @@
+{
+ "proveedor": "bch",
+ "fecha": "2026-12-19",
+ "descarga": {
+  "paginas": [
+   {
+    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios",
+    "ok": true,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 1835
+   },
+   {
+    "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_2P70X5wa9ZxN0yC&Q_CLIENTVERSION=2.64.0&Q_CLIENTTYPE=web",
+    "ok": true,
+    "tipo": "json",
+    "seccion": null,
+    "caracteres": 26363
+   },
+   {
+    "url": "https://sitiospublicos.bancochile.cl/mes-Is-their-sely-Doct-Grangely-In-meet-awayward?d=sitiospublicos.bancochile.cl",
+    "ok": true,
+    "tipo": "json",
+    "seccion": null,
+    "caracteres": 690
+   }
+  ],
+  "secciones": {
+   "Sabores": "no se pudo reabrir el inicio",
+   "Delivery": "no encontrada",
+   "Marcas y cuotas": "no encontrada"
+  },
+  "avisos": [
+   "Sabores: la URL directa falló (HTTP 403); se busca por nombre",
+   "ninguna sección encontrada: se usa la página general"
+  ],
+  "fichas_de_detalle": 0,
+  "muestra": ""
+ },
+ "extraccion": {
+  "bloques": 1,
+  "bloques_fallidos": 0,
+  "errores_extractor": [],
+  "extraidos_brutos": 0
+ },
+ "resultado": {
+  "beneficios": 0,
+  "fuera_de_categoria": 0,
+  "invalidos": 0,
+  "por_categoria": {
+   "rest": 0,
+   "comida": 0,
+   "compras": 0
+  }
+ }
+}

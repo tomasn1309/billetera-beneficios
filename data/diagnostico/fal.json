@@ -1,0 +1,52 @@
+{
+ "proveedor": "fal",
+ "fecha": "2026-12-19",
+ "descarga": {
+  "paginas": [
+   {
+    "url": "https://www.bancofalabella.cl/descuentos/restaurantes",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Restaurantes",
+    "caracteres": 2228
+   },
+   {
+    "url": "https://www.bancofalabella.cl/descuentos/antojos",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Antojos",
+    "caracteres": 2435
+   },
+   {
+    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-barra-chalaca",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Restaurantes",
+    "caracteres": 3147
+   }
+  ],
+  "secciones": {
+   "Restaurantes": "url: 2228 caracteres, 0 respuestas JSON",
+   "Antojos": "url: 2435 caracteres, 0 respuestas JSON"
+  },
+  "avisos": [],
+  "fichas_de_detalle": 24,
+  "muestra": "En estos momentos no lo podemos atender, por favor inténtelo más tarde.\nEntendido\nPersonas\nEmpresa\nFalabella\nViajes Falabella\nSeguros Falabella\nSodimac\nTottus\nEducación Financiera\nBuscar\nHazte cliente\nMi Cuenta\nTarjetas CMR\nCuentas\nCréditos\nAvance y Súper Avance\nBeneficios y Fpuntos\nInversiones\nSeguros\nAyuda y Contacto\nUsamos cookies para mejorar tu experiencia. Consulta más aquí.\nInicio\nDescuentos\nRestaurantes\nFiltros (1)\nLimpiar filtros\nUbicación\nPara hoy\nCategorías de Beneficios\nTodos\nFpuntos\nElite\nFalabella.com\nRegiones\nAntojos\nTiendas\nViajes\nTransporte\nEntretención\nSalud\nBelleza\nServicios\nHogar\nMascotas\nCuotas Sin Interés\nEducación\nOtros\nVer menos Categorías\nTipo de compra\nPresencial\nOn"
+ },
+ "extraccion": {
+  "bloques": 1,
+  "bloques_fallidos": 0,
+  "errores_extractor": [],
+  "extraidos_brutos": 4
+ },
+ "resultado": {
+  "beneficios": 3,
+  "fuera_de_categoria": 0,
+  "invalidos": 0,
+  "por_categoria": {
+   "rest": 1,
+   "comida": 2,
+   "compras": 0
+  }
+ }
+}

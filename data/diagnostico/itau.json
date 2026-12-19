@@ -1,0 +1,127 @@
+{
+ "proveedor": "itau",
+ "fecha": "2026-12-19",
+ "descarga": {
+  "paginas": [
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+    "ok": true,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 1554
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-black/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-legend/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/de-compras/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/dia-de-los-enamorados/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/hogar-2/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/ruta-gourmet/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/salud-y-belleza/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/sustentable/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/tiempo-libre/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   },
+   {
+    "url": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/verano/",
+    "ok": false,
+    "tipo": "html",
+    "seccion": null,
+    "caracteres": 0,
+    "error": "HTTP 403"
+   }
+  ],
+  "secciones": {
+   "Ruta gourmet": "no encontrada"
+  },
+  "avisos": [
+   "ninguna sección encontrada: se usa la página general"
+  ],
+  "fichas_de_detalle": 11,
+  "muestra": ""
+ },
+ "extraccion": {
+  "bloques": 1,
+  "bloques_fallidos": 0,
+  "errores_extractor": [],
+  "extraidos_brutos": 0
+ },
+ "resultado": {
+  "beneficios": 0,
+  "fuera_de_categoria": 0,
+  "invalidos": 0,
+  "por_categoria": {
+   "rest": 0,
+   "comida": 0,
+   "compras": 0
+  }
+ }
+}

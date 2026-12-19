@@ -1,0 +1,73 @@
+{
+ "proveedor": "ent",
+ "fecha": "2026-12-19",
+ "descarga": {
+  "paginas": [
+   {
+    "url": "https://www.entel.cl/beneficios",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Comida",
+    "caracteres": 2732
+   },
+   {
+    "url": "https://www.entel.cl/tiendas",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Tiendas",
+    "caracteres": 5028
+   },
+   {
+    "url": "https://megazord.en.tel/api/get-google-sheet/",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Tiendas",
+    "caracteres": 37073
+   },
+   {
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Tiendas",
+    "caracteres": 18586
+   },
+   {
+    "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php?Q_ZoneID=ZN_cANXMM1vocR1GUl&Q_CLIENTVERSION=2.64.0&Q_CLIENTTYPE=web",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Tiendas",
+    "caracteres": 7589
+   },
+   {
+    "url": "https://altiplano.entel.cl/api/content/spaces/transversales/types/configuracion-chat-conversacional/entries?locale=es&meta.slug=chat-sesion-",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Tiendas",
+    "caracteres": 720
+   }
+  ],
+  "secciones": {
+   "Comida": "pestaña: 2732 caracteres, 0 respuestas JSON",
+   "Tiendas": "enlace: 5028 caracteres, 4 respuestas JSON"
+  },
+  "avisos": [],
+  "fichas_de_detalle": 24,
+  "muestra": "Planes Móviles\nHogar\nEquipos\nAccesorios\nPrepago\nServicio al cliente\nTiendas\nClub Entel\nPagar Cuenta\nMi Entel\nVolver a\nBeneficios\nNuevos beneficios\nen tu App Entel\nStarbucks\n30% dcto. en bebidas martes y miércoles.\nCinemark\nDescuentos en entradas y confitería todos los días.\nDunkin\nObtén un 30% dcto. todos los jueves en el total de tu boleta.\nPapa Johns\nConsigue tu promo imperdible con el Club Entel.\n¿Eres cliente Entel? Revisa todos los beneficios en la App Entel\nConoce 93 beneficios del Club\nTodos\nComida\nDeportes\nMascotas\nBienestar\nEntretención\nSostenibilidad\nViajes\nEventos\n¿Qué día vas a usar el descuento?\nLunes\nMartes\nMiércoles\nJueves\nViernes\nSábado\nDomingo\n28 opciones disponibles\n30% des"
+ },
+ "extraccion": {
+  "bloques": 3,
+  "bloques_fallidos": 0,
+  "errores_extractor": [],
+  "extraidos_brutos": 25
+ },
+ "resultado": {
+  "beneficios": 25,
+  "fuera_de_categoria": 0,
+  "invalidos": 0,
+  "por_categoria": {
+   "rest": 4,
+   "comida": 17,
+   "compras": 4
+  }
+ }
+}

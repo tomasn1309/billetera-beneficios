@@ -1,0 +1,59 @@
+{
+ "proveedor": "cop",
+ "fecha": "2026-12-19",
+ "descarga": {
+  "paginas": [
+   {
+    "url": "https://copecpay.cl/beneficios/restaurante/",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Restaurante",
+    "caracteres": 4660
+   },
+   {
+    "url": "https://copecpay.cl/wp-json/custom/v1/beneficios/",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Restaurante",
+    "caracteres": 60000
+   },
+   {
+    "url": "https://copecpay.cl/beneficios/ruta-sabores/",
+    "ok": true,
+    "tipo": "html",
+    "seccion": "Ruta Sabores",
+    "caracteres": 4244
+   },
+   {
+    "url": "https://copecpay.cl/wp-json/custom/v1/beneficios/",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Ruta Sabores",
+    "caracteres": 60000
+   }
+  ],
+  "secciones": {
+   "Restaurante": "enlace: 4660 caracteres, 1 respuestas JSON",
+   "Ruta Sabores": "enlace: 4244 caracteres, 1 respuestas JSON"
+  },
+  "avisos": [],
+  "fichas_de_detalle": 24,
+  "muestra": "Centro de preferencia de la privacidad\nUSO DE COOKIES Utilizamos cookies en nuestro sitio web. Algunas de ellas son estrictamente necesarias para el funcionamiento del sitio, y otras son opcionales. Esto es para:\nMejorar la experiencia de la navegación.\nAlmacenar y/o acceder a información en un dispositivo.\nPublicidad y contenido personalizado, medición de publicidad y contenido, investigación de audiencia y desarrollo de servicios.\nAl seleccionar “ACEPTAR”, autorizas la instalación de las cookies opcionales. También puedes rechazarlas  seleccionando “CONFIGURAR”. Cuando aceptas las cookies, éstas y otras tecnologías similares pueden utilizarse para acceder a datos personales, incluyendo vis"
+ },
+ "extraccion": {
+  "bloques": 3,
+  "bloques_fallidos": 0,
+  "errores_extractor": [],
+  "extraidos_brutos": 25
+ },
+ "resultado": {
+  "beneficios": 23,
+  "fuera_de_categoria": 0,
+  "invalidos": 0,
+  "por_categoria": {
+   "rest": 16,
+   "comida": 5,
+   "compras": 2
+  }
+ }
+}
