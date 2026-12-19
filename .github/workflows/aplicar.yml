@@ -1,0 +1,29 @@
+name: Aplicar actualización (una vez)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Desempaquetar actualizacion.zip
+        run: |
+          test -f actualizacion.zip || { echo "Falta actualizacion.zip en la raíz del repo"; exit 1; }
+          unzip -o -q actualizacion.zip
+          rm -f actualizacion.zip data/ALERTA.txt
+          git config user.name "billetera-bot"
+          git config user.email "billetera-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Actualización: Itaú, categorías de comida y tiendas, modo de uso, tarjetas y sucursales" || echo "Nada que aplicar"
+          git push
+  desplegar:
+    needs: aplicar
+    uses: ./.github/workflows/pages.yml
+    secrets: inherit
