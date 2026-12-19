@@ -7,6 +7,10 @@ Reglas (todas puras, sin red, cubiertas por tests):
   en corridas sanas se da de baja.
 - Un beneficio con vigencia vencida se da de baja siempre.
 - Los beneficios con origen "manual" (data/manual.json) nunca se dan de baja por ausencia.
+- Si una sección del sitio no se pudo abrir en esta corrida, lo que venía de ella NO suma ausencias
+  (que una pestaña no cargue no significa que los beneficios terminaron).
+- sync_catalogo alinea los datos con sources.yaml: proveedores nuevos o retirados y categorías que
+  ya no interesan se dan de baja de inmediato.
 """
 from __future__ import annotations
 
@@ -15,7 +19,7 @@ import math
 from dataclasses import dataclass, field
 from typing import Any
 
-from .models import CAMPOS_ACTUALIZABLES
+from .models import CAMPOS_ACTUALIZABLES, CATEGORIAS, MODOS, enriquecer
 
 
 @dataclass
@@ -23,6 +27,8 @@ class ProviderResult:
     ok: bool
     items: list[dict[str, Any]] = field(default_factory=list)
     error: str | None = None
+    completo: bool = True                       # ¿se abrieron todas las secciones configuradas?
+    secciones_ok: set[str] | None = None        # secciones que sí se leyeron
 
 
 @dataclass
@@ -49,6 +55,44 @@ def is_healthy(result: ProviderResult | None, prev_count: int, cfg: dict) -> tup
     if prev_count and n < math.ceil(cfg["min_ratio"] * prev_count):
         return False, f"cayó de {prev_count} a {n} beneficios; se conservan los datos anteriores"
     return True, "ok"
+
+
+def _puede_contar_ausencia(b: dict, res: ProviderResult) -> bool:
+    if res.completo:
+        return True
+    return bool(b.get("seccion")) and res.secciones_ok is not None and b["seccion"] in res.secciones_ok
+
+
+def sync_catalogo(prev: dict, provs: dict, today: str) -> tuple[dict, list[dict]]:
+    """Alinea lo publicado con sources.yaml. Devuelve (datos, beneficios dados de baja)."""
+    data = copy.deepcopy(prev)
+    retired: list[dict] = []
+    data["categorias"] = dict(CATEGORIAS)
+    data["modos"] = dict(MODOS)
+    actuales = data.setdefault("proveedores", {})
+    for k in list(actuales):
+        if k not in provs:
+            del actuales[k]
+    for k, v in provs.items():
+        e = actuales.setdefault(k, {})
+        e.update(nombre=v["nombre"], color=v["color"], fuente=v["inicio"][0],
+                 tarjetas=[{"id": c["id"], "nombre": c["nombre"]} for c in v.get("tarjetas", [])],
+                 secciones=[x["nombre"] for x in v.get("secciones", [])])
+    keep = []
+    for b in data.get("beneficios", []):
+        motivo = None
+        if b["proveedor"] not in provs:
+            motivo = "proveedor que ya no se sigue"
+        elif b.get("categoria") not in CATEGORIAS:
+            motivo = "fuera de las categorías de interés (comida y tiendas)"
+        if motivo:
+            b.update(estado="retirado", retirado=today, motivo_baja=motivo)
+            retired.append(b)
+        else:
+            enriquecer(b, provs[b["proveedor"]].get("tarjetas", []))
+            keep.append(b)
+    data["beneficios"] = keep
+    return data, retired
 
 
 def merge(prev: dict, results: dict[str, ProviderResult], today: str, cfg: dict,
@@ -90,6 +134,9 @@ def merge(prev: dict, results: dict[str, ProviderResult], today: str, cfg: dict,
                 b.update(ultimo_visto=today, verificado=today, ausencias=0, estado="activo")
                 if b.get("origen") == "semilla":
                     b["origen"] = "scraper"
+                out.append(b)
+            elif not _puede_contar_ausencia(b, res):
+                rep.sin_confirmar.append(b)
                 out.append(b)
             else:
                 b["ausencias"] = b.get("ausencias", 0) + 1

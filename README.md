@@ -1,99 +1,74 @@
 # Mi Billetera de Beneficios
 
-Web personal que junta los beneficios de **Banco de Chile, Santander, Falabella (CMR/Débito), Copec Pay y Entel**, los ordena por día y por tarjeta, y los muestra en un mapa según dónde estás. Un pipeline semanal revisa los sitios de cada proveedor y agrega o da de baja beneficios solo.
+Web personal con los beneficios de **comida y tiendas** de cinco proveedores: **Banco de Chile, Banco Falabella, Itaú, Copec Pay y Entel**. Se ordenan por día y por tarjeta, dicen cómo aprovecharlos (en el local, delivery, sitio web o app) y se ven en un mapa con **todas las sucursales de la Región Metropolitana**, agrupadas por centro comercial.
+
+## Qué se sigue de cada sitio
+
+| Proveedor | Secciones que importan |
+|---|---|
+| Banco de Chile | Sabores, Delivery, Marcas y cuotas |
+| Banco Falabella | Restaurantes, Antojos |
+| Itaú | Ruta gourmet |
+| Copec Pay | Restaurante, Ruta Sabores |
+| Entel | Comida, Tiendas |
+
+Se define en `pipeline/sources.yaml`: URLs de inicio, secciones (se buscan por su nombre visible) y el catálogo de tarjetas de cada banco. Si un sitio cambia, se corrige ahí.
+
+## Cómo funciona
 
 ```
-GitHub Actions (lunes y día 1 de cada mes)
-  └─ pipeline/run.py
-       1. fetch.py     Playwright abre cada sitio (renderiza JS, sigue enlaces de detalle)
-       2. extract.py   Gemini (gratis) o Claude convierte el texto en beneficios estructurados (JSON)
-       3. models.py    normaliza: id estable, días, categoría, % numérico
-       4. merge.py     altas / cambios / ausencias / bajas / vencidos, con resguardos
-       5. geocode.py   direcciones -> lat/lng; cadenas -> sucursales (OpenStreetMap, o Google si hay key)
-       6. data/beneficios.json + data/cambios/AAAA-MM-DD.md + data/estado.json
-  └─ commit al repo  ->  workflow "Publicar sitio"  ->  GitHub Pages
+GitHub Actions (lunes y día 1 de cada mes)  ->  python -m pipeline.run
+  1. fetch.py     Playwright abre cada sitio, entra a cada sección (enlace o pestaña), expande "Ver más",
+                  captura el texto y las respuestas JSON de fondo, y sigue las fichas de detalle
+  2. extract.py   Gemini (gratis) o Claude lo convierte en beneficios: comercio, descuento, días, tarjetas,
+                  modo de uso, cómo usarlo, direcciones. Solo comida y tiendas
+  3. models.py    normaliza, descarta lo que no es comida ni tiendas y calcula qué tarjetas califican
+  4. merge.py     altas, cambios, ausencias, bajas y vencidos, con resguardos
+  5. geocode.py   OpenStreetMap: todas las sucursales de cada comercio en la RM y su centro comercial
+  6. data/        beneficios.json, sucursales.json, cambios/, estado.json y diagnostico/
+Después se publica la web (GitHub Pages).
 ```
 
-## Cómo decide qué agregar y qué quitar
+## Cómo saber si va bien o mal
+
+1. **Actions → Actualizar beneficios**: abre la última corrida; el resumen muestra ✅ o ⚠️ por proveedor.
+2. **`data/ALERTA.txt`**: si existe, un proveedor lleva 2 o más corridas fallidas.
+3. **`data/diagnostico/<proveedor>.json`**: qué páginas abrió, qué secciones encontró, cuántos beneficios extrajo y cuántos descartó. Es lo primero que se mira cuando algo falla.
+4. **`data/cambios/AAAA-MM-DD.md`**: qué entró, qué salió y qué cambió.
+
+## Reglas de altas y bajas
 
 | Situación | Qué pasa |
 |---|---|
-| Aparece un beneficio nuevo | Se agrega con `primer_visto` = hoy y la etiqueta **Nuevo** por 10 días |
-| Vuelve a aparecer | Se actualizan sus campos y queda **verificado** hoy |
-| No aparece en una corrida | Suma una ausencia y la web muestra “Confirma en la app” |
-| No aparece en 2 corridas sanas seguidas | Se da de baja y pasa a `data/retirados.json` |
+| Aparece un beneficio nuevo | Se agrega con la etiqueta **Nuevo** por 10 días |
+| Vuelve a aparecer | Se actualiza y queda verificado hoy |
+| No aparece en una corrida | Suma una ausencia y la web dice “Confirma en la app” |
+| No aparece en 2 corridas sanas seguidas | Se da de baja (`data/retirados.json`) |
 | Su `vigencia_hasta` ya pasó | Se da de baja de inmediato |
-| El sitio de un proveedor falla, o trae menos del 40% de lo que había | **No se toca nada** de ese proveedor y se reporta |
-| Un proveedor falla 2 corridas seguidas | Se abre (o comenta) un issue en GitHub |
-| Está en `data/manual.json` | Nunca se da de baja por ausencia (útil para beneficios que el scraper no ve) |
+| Una sección del sitio no abrió | Lo que venía de ella **no** suma ausencias |
+| Un sitio falla o trae menos del 40% de lo anterior | No se toca nada de ese proveedor |
+| Cambias `sources.yaml` (otro banco, otra categoría) | Lo que ya no corresponde se da de baja al instante |
+| Está en `data/manual.json` | Nunca se da de baja por ausencia |
 
-Todas estas reglas están en `pipeline/merge.py` y cubiertas por `tests/test_merge.py`.
+## Mis tarjetas
 
-Se usa un modelo de lenguaje para extraer en vez de selectores CSS porque los bancos rediseñan sus sitios seguido: mientras el texto del beneficio siga visible, la extracción sigue funcionando. Si cambia una URL, se corrige en `pipeline/sources.yaml`.
+En la web, **Mis tarjetas** guarda (solo en tu navegador) qué tarjeta tienes en cada banco. Un beneficio que exige otra tarjeta se oculta; si no marcas ninguna, se muestra todo. El catálogo de tarjetas y sus palabras clave están en `sources.yaml`: ajusta los nombres si no coinciden con los tuyos.
 
 ## Puesta en marcha (gratis)
 
-Todo funciona sin pagar nada: el mapa es OpenStreetMap, la ubicación de locales usa OpenStreetMap (Nominatim y Overpass) y la extracción usa el plan gratuito de Gemini. Solo necesitas **una key**:
+1. **Key de Gemini** (gratis, sin tarjeta): [aistudio.google.com/apikey](https://aistudio.google.com/apikey) → *Create API key*.
+2. **Secretos** en *Settings → Secrets and variables → Actions*: `GEMINI_API_KEY` y, para Google Maps, `GOOGLE_MAPS_KEY` (Maps JavaScript API, restringida a `https://TU_USUARIO.github.io/*`). Sin esta última el mapa usa OpenStreetMap.
+3. **Pages**: *Settings → Pages → Source: GitHub Actions*.
+4. **Actions → Actualizar beneficios → Run workflow**.
 
-1. **Key de Gemini (gratis, sin tarjeta)**: entra a [aistudio.google.com/apikey](https://aistudio.google.com/apikey) con tu cuenta de Google y toca *Create API key*. Copia la key.
-2. **Secreto en GitHub**: en tu repo, *Settings → Secrets and variables → Actions → New repository secret*. Nombre: `GEMINI_API_KEY`, valor: la key.
-3. **GitHub Pages**: *Settings → Pages → Source: GitHub Actions*.
-4. **Permisos del bot**: *Settings → Actions → General → Workflow permissions → Read and write permissions*.
-5. **Primera corrida**: *Actions → Actualizar beneficios → Run workflow*. Al terminar, el resumen muestra el estado de cada proveedor y qué entró o salió. La web queda en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPO/`.
-
-> Los sitios de los bancos no se pudieron probar en vivo al construir esto. Es posible que en la primera corrida algún proveedor falle por URL o bloqueo; los resguardos mantienen sus datos actuales. Revisa el artefacto *paginas-descargadas* de la corrida y ajusta `pipeline/sources.yaml`.
-
-### Opcionales (pagados)
-
-| Secreto | Para qué | Nota |
-|---|---|---|
-| `GOOGLE_MAPS_KEY` | Usar Google Maps en vez de OpenStreetMap | Google exige una cuenta de facturación con tarjeta, aunque el uso personal quede dentro de la cuota gratuita |
-| `GOOGLE_GEOCODING_KEY` | Ubicar direcciones y sucursales con Google | Más preciso que OpenStreetMap para cadenas pequeñas; misma condición de tarjeta |
-| `ANTHROPIC_API_KEY` | Extraer con Claude en vez de Gemini | Se usa solo si no hay `GEMINI_API_KEY`, o si defines la variable `BB_EXTRACTOR=anthropic` |
-
-### Límites del plan gratuito
-
-- **Gemini**: el plan gratis limita las solicitudes por minuto y por día; el pipeline espera unos segundos entre llamadas y reintenta si recibe un límite. Una corrida usa del orden de 10 a 20 solicitudes. Google puede usar los datos enviados en el plan gratis para mejorar sus modelos; aquí solo se envía texto público de las páginas de beneficios. El modelo se cambia con la variable `BB_GEMINI_MODEL`.
-- **OpenStreetMap**: Nominatim permite como máximo 1 consulta por segundo y el pipeline lo respeta; todo queda en caché en `data/geocache.json`. Los locales de cadenas solo aparecen si están registrados en OpenStreetMap.
-- **Mapa**: usa los mapas base de CARTO sobre OpenStreetMap, gratuitos para uso personal con atribución.
-
-## Uso local
+## Desarrollo local
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt && python -m playwright install chromium
-python -m pytest -q                                  # tests del pipeline
-
-export GEMINI_API_KEY=...
-python -m pipeline.run --solo fal --dry-run          # prueba un proveedor sin escribir
-python -m pipeline.run                               # corrida completa
-python -m pipeline.run --desde-cache                 # re-extrae sin volver a descargar
-
-python scripts/build_site.py && python -m http.server -d _site 8000
-# abre http://localhost:8000
-
-python scripts/build_artifact.py                     # versión de una sola página, sin Google Maps
+python -m pytest -q
+GEMINI_API_KEY=... python -m pipeline.run --solo itau --dry-run   # prueba un proveedor sin escribir
+python -m pipeline.run --solo-ubicar                              # solo sucursales y centros comerciales
+GOOGLE_MAPS_KEY=... python scripts/build_site.py && python -m http.server -d _site 8000
 ```
 
-## La web
-
-- **Semana**: cada día muestra cuántos beneficios tienes y una barra apilada por proveedor.
-- **Tarjetas**: activa o desactiva proveedores (se recuerda en tu navegador). Filtro por rubro y búsqueda.
-- **Ubicación**: “Usar mi ubicación” pide el GPS del navegador (requiere HTTPS, que GitHub Pages da). Si no quieres compartirla, elige tu comuna o toca “Estoy aquí” y marca el mapa.
-- **Cercanía**: con ubicación activa, la lista se ordena por distancia al local más cercano de cada beneficio y cada uno tiene “Cómo llegar” en Google Maps.
-- El mapa es OpenStreetMap por defecto; con `GOOGLE_MAPS_KEY` usa Google Maps. Si ninguno carga, queda un mapa simple con los límites comunales de Santiago.
-
-## Archivos
-
-```
-data/beneficios.json   datos publicados (lo lee la web)
-data/manual.json       beneficios que mantienes a mano
-data/retirados.json    historial de bajas con motivo
-data/cambios/          un reporte por corrida
-data/estado.json       salud de cada proveedor
-data/geocache.json     caché de geocoding y sucursales
-pipeline/sources.yaml  URLs y umbrales por proveedor
-web/                   index.html, styles.css, app.js, map-leaflet.js, map-google.js, map-svg.js, comunas.json, vendor/leaflet
-```
-
-Límites comunales: datos BCN vía el paquete `react-chile-map` (MIT). Mapa: Leaflet (BSD-2), OpenStreetMap y CARTO.
+Mapas: Google Maps si hay key; si no, Leaflet + OpenStreetMap, con agrupación de puntos. Los datos de beneficios son de sitios públicos y pueden cambiar: confirma siempre las condiciones en la app del banco antes de pagar.

@@ -34,11 +34,14 @@ window.BB_createMap = window.BB_createMap || async function (el, opts) {
     const s = scale() * 1.6;
     gPins.innerHTML = spots.map(sp => {
       const [x, y] = proj(sp.lat, sp.lng), act = sp.key === activeKey, r = (act ? 11 : 8) * s;
+      const forma = sp.mall
+        ? `<rect x="${x - r}" y="${y - r}" width="${r * 2}" height="${r * 2}" rx="${r * .35}" fill="${sp.color}" stroke="var(--surface)" stroke-width="${2.2 * s}"/>`
+        : `<circle cx="${x}" cy="${y}" r="${r}" fill="${sp.color}" stroke="var(--surface)" stroke-width="${2.2 * s}"/>`;
       return `<g data-key="${sp.key}" style="cursor:pointer">
         <circle cx="${x}" cy="${y}" r="${r * 2.1}" fill="transparent"/>
         ${act ? `<circle cx="${x}" cy="${y}" r="${r + 6 * s}" fill="${sp.color}" opacity=".22"/>` : ""}
-        <circle cx="${x}" cy="${y}" r="${r}" fill="${sp.color}" stroke="var(--surface)" stroke-width="${2.2 * s}"/>
-        ${sp.items.length > 1 ? `<text x="${x}" y="${y + 3.6 * s}" text-anchor="middle" font-size="${10 * s}" font-weight="700" fill="var(--surface)" font-family="var(--f-body)" pointer-events="none">${sp.items.length}</text>` : ""}
+        ${forma}
+        ${sp.items.length > 1 || sp.mall ? `<text x="${x}" y="${y + 3.6 * s}" text-anchor="middle" font-size="${10 * s}" font-weight="700" fill="var(--surface)" font-family="var(--f-body)" pointer-events="none">${sp.items.length}</text>` : ""}
       </g>`;
     }).join("");
   }

@@ -84,10 +84,11 @@ def test_cambio_de_direccion_obliga_a_regeocodificar():
 def test_normalize():
     n = normalize({"comercio": "Dunkin'", "descuento": "40%", "categoria": "comida", "dias": [1, 1, 9], "tarjetas": "CMR"}, "fal", "u")
     assert n["dias"] == [1] and n["descuento_valor"] == 40 and n["id"] == "fal-dunkin-1"
-    assert normalize({"comercio": "X", "descuento": "90% envío", "dias": []}, "ent", "u")["descuento_valor"] is None
-    assert normalize({"comercio": "X", "descuento": "20%", "region_metropolitana": False}, "fal", "u") is None
-    assert normalize({"comercio": "", "descuento": "20%"}, "fal", "u") is None
-    assert normalize({"comercio": "Y", "descuento": "20%", "categoria": "otra"}, "fal", "u")["categoria"] == "compras"
+    assert normalize({"comercio": "X", "descuento": "90% envío", "dias": [], "categoria": "comida"}, "ent", "u")["descuento_valor"] is None
+    assert normalize({"comercio": "X", "descuento": "20%", "categoria": "rest", "region_metropolitana": False}, "fal", "u") is None
+    assert normalize({"comercio": "", "descuento": "20%", "categoria": "rest"}, "fal", "u") is None
+    assert normalize({"comercio": "Y", "descuento": "20%", "categoria": "otra"}, "fal", "u") is None   # fuera de comida y tiendas
+    assert normalize({"comercio": "Z", "descuento": "20%", "categoria": "viajes"}, "fal", "u") is None
 
 
 def test_reporte():
@@ -95,3 +96,43 @@ def test_reporte():
     _, _, rep = merge(prev, {"fal": ProviderResult(True, [b("fal", "Tanta"), b("fal", "Dunkin", (1,)), b("fal", "Nuevo", (3,))])}, HOY, CFG)
     md = report_markdown(rep, HOY)
     assert "Nuevos (1)" in md and "Nuevo" in md
+
+
+def test_seccion_no_leida_no_suma_ausencias():
+    from pipeline.merge import ProviderResult
+    prev = base([b("fal", "Tanta", seccion="Restaurantes"), b("fal", "Dunkin", (1,), seccion="Antojos"), b("fal", "Otro", (2,), seccion="Antojos")])
+    # solo se pudo leer "Restaurantes"; lo de "Antojos" no se ve pero tampoco se cuenta como ausente
+    res = ProviderResult(True, [b("fal", "Tanta", seccion="Restaurantes"), b("fal", "Nuevo", (3,), seccion="Restaurantes"), b("fal", "Otro2", (4,), seccion="Restaurantes")],
+                         completo=False, secciones_ok={"Restaurantes"})
+    for d in ("2026-10-12", "2026-10-19", "2026-10-26"):
+        prev, ret, rep = merge(prev, {"fal": res}, d, CFG)
+        assert not ret
+    assert {"Dunkin", "Otro"} <= {x["comercio"] for x in prev["beneficios"]}
+    assert all(x["ausencias"] == 0 for x in prev["beneficios"] if x["seccion"] == "Antojos")
+
+
+def test_sync_catalogo_baja_lo_que_no_interesa():
+    from pipeline.merge import sync_catalogo
+    provs = {"fal": {"nombre": "F", "color": "fal", "inicio": ["u"], "tarjetas": [{"id": "cmr-elite", "nombre": "Elite", "claves": ["elite"]}], "secciones": [{"nombre": "Restaurantes"}]},
+             "itau": {"nombre": "I", "color": "itau", "inicio": ["u2"], "tarjetas": []}}
+    prev = base([b("fal", "Tanta"), b("fal", "Viaje", categoria="viajes"), b("san", "Kato")])
+    data, ret = sync_catalogo(prev, provs, HOY)
+    assert [x["comercio"] for x in data["beneficios"]] == ["Tanta"]
+    assert {x["comercio"] for x in ret} == {"Viaje", "Kato"}
+    assert "san" not in data["proveedores"] and "itau" in data["proveedores"]
+    assert data["proveedores"]["fal"]["tarjetas"] == [{"id": "cmr-elite", "nombre": "Elite"}]
+    assert data["beneficios"][0]["modo"] == ["presencial"]       # migración suave desde "canal"
+
+
+def test_tarjetas_y_modos():
+    from pipeline.models import tarjetas_aplicables, limpiar_modos, normalize
+    cat = [{"id": "legend", "grupo": "credito", "claves": ["legend"]}, {"id": "black", "grupo": "credito", "claves": ["black"]},
+           {"id": "debito", "grupo": "debito", "claves": []}]
+    assert tarjetas_aplicables("Tarjeta Legend", cat) == ["legend"]
+    assert tarjetas_aplicables("Black y Legend", cat) == ["black", "legend"]
+    assert tarjetas_aplicables("Tarjetas de crédito", cat) == ["black", "legend"]
+    assert tarjetas_aplicables("Todas las tarjetas", cat) == []
+    assert tarjetas_aplicables("", cat) == [] and tarjetas_aplicables("algo raro", cat) == []
+    assert limpiar_modos("Presencial y delivery en Rappi") == ["presencial", "delivery"]
+    n = normalize({"comercio": "Kobo", "descuento": "30%", "categoria": "comida", "modo": ["online", "xx"], "tarjetas": "Legend"}, "itau", "u", cat)
+    assert n["modo"] == ["online"] and n["tarjetas_ids"] == ["legend"] and n["cadena"] is False

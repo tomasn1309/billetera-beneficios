@@ -25,7 +25,14 @@
     let tiles = L.tileLayer(isDark() ? TILES.dark : TILES.light, { attribution: ATTR, subdomains: "abcd", maxZoom: 19 }).addTo(map);
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => tiles.setUrl(isDark() ? TILES.dark : TILES.light));
 
-    const layer = L.layerGroup().addTo(map);
+    const useCluster = !!L.markerClusterGroup;
+    const layer = (useCluster ? L.markerClusterGroup({
+      showCoverageOnHover: false, maxClusterRadius: 42, spiderfyOnMaxZoom: true, chunkedLoading: true, disableClusteringAtZoom: 17,
+      iconCreateFunction: c => {
+        const n = c.getChildCount(), size = n < 10 ? 34 : n < 100 ? 40 : 46;
+        return L.divIcon({ html: `<div class="bb-cluster" style="width:${size}px;height:${size}px">${n}</div>`, className: "", iconSize: [size, size] });
+      }
+    }) : L.layerGroup()).addTo(map);
     let userLayer = null, picking = false;
     map.on("click", e => {
       if (!picking) return;
@@ -36,23 +43,27 @@
     return {
       render(spots, key) {
         layer.clearLayers();
+        let act = null;
+        const ms = [];
         for (const sp of spots) {
-          const act = sp.key === key;
-          const m = L.circleMarker([sp.lat, sp.lng], {
-            radius: act ? 12 : 8, color: "#ffffff", weight: 2.5,
-            fillColor: css("--" + sp.colorVar), fillOpacity: 1
-          }).addTo(layer);
-          if (sp.items.length > 1) {
-            L.marker([sp.lat, sp.lng], {
-              interactive: false,
-              icon: L.divIcon({ className: "bb-count", html: String(sp.items.length), iconSize: [16, 16] })
-            }).addTo(layer);
-          }
+          const on = sp.key === key;
+          const n = sp.items.length;
+          const m = L.marker([sp.lat, sp.lng], {
+            icon: L.divIcon({
+              className: "", iconSize: sp.mall ? [28, 28] : [20, 20],
+              html: sp.mall ? `<div class="bb-mall${on ? " act" : ""}">${n}</div>`
+                : `<div class="bb-pin${on ? " act" : ""}" style="--c:${css("--" + sp.colorVar)}">${n > 1 ? n : ""}</div>`
+            }),
+            zIndexOffset: on ? 1000 : sp.mall ? 100 : 0, title: sp.label
+          });
           m.on("click", () => opts.onSpot(sp.key));
-          if (act) {
-            m.bindPopup(window.BB_spotInfoHTML(sp), { maxWidth: 280 }).openPopup();
-            m.bringToFront();
-          }
+          if (on) { m.bindPopup(window.BB_spotInfoHTML(sp), { maxWidth: 280 }); act = m; }
+          ms.push(m);
+        }
+        layer.addLayers ? layer.addLayers(ms) : ms.forEach(m => m.addTo(layer));
+        if (act) {
+          if (layer.zoomToShowLayer) layer.zoomToShowLayer(act, () => act.openPopup());
+          else act.openPopup();
         }
       },
       setUser(u) {

@@ -66,28 +66,44 @@
       opts.onPick({ lat: e.latLng.lat(), lng: e.latLng.lng() });
     });
 
+    const SQUARE = "M-10,-10 h20 v20 h-20 z";
     function icon(sp, act) {
+      if (sp.mall) return { path: SQUARE, scale: act ? 1.25 : 1, fillColor: css("--mall") || "#152030", fillOpacity: 1, strokeColor: "#ffffff", strokeWeight: 2.5, labelOrigin: new g.Point(0, 0) };
       return {
         path: g.SymbolPath.CIRCLE, scale: act ? 12 : 9,
         fillColor: css("--" + sp.colorVar) || "#152030", fillOpacity: 1,
         strokeColor: "#ffffff", strokeWeight: 2.5
       };
     }
+    const MC = window.markerClusterer && window.markerClusterer.MarkerClusterer;
+    const clusterer = MC ? new MC({
+      map, markers: [],
+      renderer: {
+        render: ({ count, position }) => new g.Marker({
+          position, zIndex: 2000 + count,
+          label: { text: String(count), color: css("--bg") || "#fff", fontSize: "12px", fontWeight: "700" },
+          icon: { path: g.SymbolPath.CIRCLE, scale: count < 10 ? 16 : count < 100 ? 20 : 24, fillColor: css("--ink") || "#152030", fillOpacity: 1, strokeColor: "#ffffff", strokeWeight: 3 }
+        })
+      }
+    }) : null;
     return {
       render(spots, key) {
-        markers.forEach(m => m.setMap(null)); markers = [];
+        if (clusterer) clusterer.clearMarkers(); else markers.forEach(m => m.setMap(null));
+        markers = [];
+        let actM = null;
         for (const sp of spots) {
           const act = sp.key === key;
           const m = new g.Marker({
-            map, position: { lat: sp.lat, lng: sp.lng }, icon: icon(sp, act), zIndex: act ? 999 : 1,
-            title: sp.items.map(b => b.descuento + " " + b.comercio).join(" / "),
-            label: sp.items.length > 1 ? { text: String(sp.items.length), color: "#fff", fontSize: "11px", fontWeight: "700" } : null
+            position: { lat: sp.lat, lng: sp.lng }, icon: icon(sp, act), zIndex: act ? 999 : sp.mall ? 50 : 1,
+            title: sp.mall ? sp.label : sp.items.map(b => b.descuento + " " + b.comercio).join(" / "),
+            label: sp.items.length > 1 || sp.mall ? { text: String(sp.items.length), color: "#fff", fontSize: "11px", fontWeight: "700" } : null
           });
           m.addListener("click", () => { opts.onSpot(sp.key); });
-          if (act) { info.setContent(window.BB_spotInfoHTML(sp)); info.open({ map, anchor: m }); }
+          if (act) { actM = m; info.setContent(window.BB_spotInfoHTML(sp)); }
           markers.push(m);
         }
-        if (!spots.some(s => s.key === key)) info.close();
+        if (clusterer) clusterer.addMarkers(markers); else markers.forEach(m => m.setMap(map));
+        if (actM) info.open({ map, anchor: actM }); else info.close();
       },
       setUser(u) {
         if (userMarker) { userMarker.setMap(null); userHalo.setMap(null); userMarker = userHalo = null; }

@@ -1,62 +1,96 @@
-# Fuentes que revisa el pipeline. Cada proveedor tiene páginas de inicio y, opcionalmente,
-# un patrón de enlaces a seguir (páginas de detalle de cada beneficio).
-# Si un banco cambia su sitio, basta con corregir las URLs o el patrón aquí.
+# Fuentes que revisa el pipeline. Si un banco cambia su sitio, basta con corregir este archivo.
+#
+# Cada proveedor tiene:
+#   inicio     páginas de partida (el pipeline las abre con un navegador real)
+#   secciones  las ÚNICAS categorías del sitio que interesan. Se buscan por su nombre visible
+#              (un enlace o una pestaña con ese texto); si conoces la URL exacta, agrégala en "url".
+#   seguir     texto que deben contener los enlaces a las fichas de detalle de cada beneficio
+#   tarjetas   catálogo de tarjetas, para el registro "Mis tarjetas". Cada una tiene palabras clave
+#              (claves) que se buscan en el texto del beneficio; si el beneficio no nombra ninguna
+#              tarjeta, se entiende que aplica a todas. Edítalo si tus tarjetas se llaman distinto.
 
 defaults:
-  max_detalle: 40          # máximo de páginas de detalle por proveedor y corrida
+  max_detalle: 24          # máximo de fichas de detalle por proveedor y corrida
   min_beneficios: 3        # bajo esto la corrida del proveedor se considera fallida
   min_ratio: 0.4           # si cae a menos del 40% de lo que había, se considera fallida
   ausencias_para_retirar: 2  # corridas sanas seguidas sin verlo antes de darlo de baja
+  presupuesto_s: 240       # tiempo máximo de descarga por proveedor
+  presupuesto_ubicar_s: 900  # tiempo máximo buscando sucursales (lo que falte sigue en la próxima corrida)
 
 proveedores:
   bch:
     nombre: Banco de Chile
     color: bch
-    tarjetas_del_usuario: "Tarjetas de crédito y débito Banco de Chile (Visa y Mastercard)"
     inicio:
       - https://sitiospublicos.bancochile.cl/personas/beneficios
-      - https://sitiospublicos.bancochile.cl/personas/beneficios/sabores/
-    seguir: "/personas/beneficios/"
-
-  san:
-    nombre: Santander
-    color: san
-    tarjetas_del_usuario: "Tarjetas de crédito y débito Santander (Visa, Mastercard, AMEX, LIMITED, WorldMember)"
-    inicio:
-      - https://banco.santander.cl/beneficios
-      - https://banco.santander.cl/beneficios/descuentos-restaurantes
-    seguir: "/beneficios/"
-    # El sitio de Santander bloquea los servidores de GitHub (HTTP 403). Si pasa, se usa este
-    # agregador público como respaldo. Revisa siempre las condiciones en la app del banco.
-    alternativas:
-      - https://panguiapp.com/bancos/santander
+    secciones:
+      - {nombre: Sabores, url: "https://sitiospublicos.bancochile.cl/personas/beneficios/sabores/"}
+      - {nombre: Delivery}
+      - {nombre: Marcas y cuotas}
+    seguir: "/personas/beneficios/detalle/"
+    tarjetas_del_usuario: "Tarjetas de crédito y débito Banco de Chile"
+    tarjetas:
+      - {id: clasica, nombre: "Crédito Clásica / Gold", grupo: credito, claves: [clasica, gold]}
+      - {id: platinum, nombre: "Crédito Platinum", grupo: credito, claves: [platinum]}
+      - {id: signature, nombre: "Crédito Signature", grupo: credito, claves: [signature]}
+      - {id: black, nombre: "Crédito Black", grupo: credito, claves: [black]}
+      - {id: infinite, nombre: "Crédito Infinite", grupo: credito, claves: [infinite]}
+      - {id: debito, nombre: "Débito / Cuenta", grupo: debito, claves: [cuenta corriente, cuenta vista, cuenta rut]}
 
   fal:
-    nombre: Falabella (CMR / Débito)
+    nombre: Banco Falabella
     color: fal
-    tarjetas_del_usuario: "CMR Mastercard (Clásica, Premium, Elite) y Débito Banco Falabella"
     inicio:
-      - https://www.bancofalabella.cl/descuentos
-      - https://www.bancofalabella.cl/cuponeras
+      - https://www.bancofalabella.cl/descuentos/otros
+    secciones:
+      - {nombre: Restaurantes, url: "https://www.bancofalabella.cl/descuentos/restaurantes"}
+      - {nombre: Antojos, url: "https://www.bancofalabella.cl/descuentos/antojos"}
     seguir: "/descuentos/detalle/"
+    tarjetas_del_usuario: "CMR Mastercard (Clásica, Premium, Elite) y Débito Banco Falabella"
+    tarjetas:
+      - {id: cmr-clasica, nombre: "CMR Mastercard Clásica", grupo: credito, claves: [clasica]}
+      - {id: cmr-premium, nombre: "CMR Mastercard Premium", grupo: credito, claves: [premium]}
+      - {id: cmr-elite, nombre: "CMR Mastercard Elite", grupo: credito, claves: [elite]}
+      - {id: debito, nombre: "Débito Banco Falabella", grupo: debito, claves: []}
+
+  itau:
+    nombre: Itaú
+    color: itau
+    inicio:
+      - https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/
+    secciones:
+      - {nombre: Ruta gourmet}
+    seguir: "/beneficios/"
+    tarjetas_del_usuario: "Tarjetas de crédito y débito Itaú (Legend, Black, Platinum, Gold, Clásica)"
+    tarjetas:
+      - {id: clasica, nombre: "Crédito Clásica / Gold", grupo: credito, claves: [clasica, gold]}
+      - {id: platinum, nombre: "Crédito Platinum", grupo: credito, claves: [platinum]}
+      - {id: black, nombre: "Crédito Black", grupo: credito, claves: [black]}
+      - {id: legend, nombre: "Crédito Legend", grupo: credito, claves: [legend]}
+      - {id: debito, nombre: "Débito / Cuenta", grupo: debito, claves: [cuenta corriente, cuenta vista]}
 
   cop:
     nombre: Copec Pay
     color: cop
-    tarjetas_del_usuario: "Cuenta Copec Pay, tarjeta Copec Pay Mastercard y app Copec"
     inicio:
-      - https://copecpay.cl/
-      - https://ww2.copec.cl/personas/promociones
-      - https://www.fullcopec.cl/otros-beneficios
-    seguir: null
-    alternativas:
-      - https://panguiapp.com/bancos/copec-pay
+      - https://copecpay.cl/beneficios/
+    secciones:
+      - {nombre: Restaurante}
+      - {nombre: Ruta Sabores}
+    seguir: "/beneficios/"
+    tarjetas_del_usuario: "Cuenta Copec Pay, tarjeta Copec Pay Mastercard y app Copec"
+    tarjetas:
+      - {id: app, nombre: "Cuenta / app Copec Pay", claves: [copec pay, app copec]}
+      - {id: mastercard, nombre: "Tarjeta Copec Pay Mastercard", claves: [mastercard]}
 
   ent:
     nombre: Entel
     color: ent
-    tarjetas_del_usuario: "Cliente Entel (móvil u hogar)"
     inicio:
       - https://www.entel.cl/beneficios
-      - https://help.ticketmaster.cl/hc/es-cl/articles/36585076016273-Beneficios-Entel
+    secciones:
+      - {nombre: Comida}
+      - {nombre: Tiendas}
     seguir: "/beneficios/"
+    tarjetas_del_usuario: "Cliente Entel (móvil u hogar)"
+    tarjetas: []

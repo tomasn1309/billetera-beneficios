@@ -4,43 +4,134 @@
   "bch": {
    "nombre": "Banco de Chile",
    "color": "bch",
-   "fuente": "https://sitiospublicos.bancochile.cl/personas/beneficios/sabores/",
-   "ultima_actualizacion_ok": "2026-10-04"
-  },
-  "san": {
-   "nombre": "Santander",
-   "color": "san",
-   "fuente": "https://banco.santander.cl/beneficios/descuentos-restaurantes",
-   "ultima_actualizacion_ok": "2026-11-02"
+   "fuente": "https://sitiospublicos.bancochile.cl/personas/beneficios",
+   "ultima_actualizacion_ok": "2026-10-04",
+   "tarjetas": [
+    {
+     "id": "clasica",
+     "nombre": "Crédito Clásica / Gold"
+    },
+    {
+     "id": "platinum",
+     "nombre": "Crédito Platinum"
+    },
+    {
+     "id": "signature",
+     "nombre": "Crédito Signature"
+    },
+    {
+     "id": "black",
+     "nombre": "Crédito Black"
+    },
+    {
+     "id": "infinite",
+     "nombre": "Crédito Infinite"
+    },
+    {
+     "id": "debito",
+     "nombre": "Débito / Cuenta"
+    }
+   ],
+   "secciones": [
+    "Sabores",
+    "Delivery",
+    "Marcas y cuotas"
+   ]
   },
   "fal": {
-   "nombre": "Falabella (CMR / Débito)",
+   "nombre": "Banco Falabella",
    "color": "fal",
-   "fuente": "https://www.bancofalabella.cl/descuentos",
-   "ultima_actualizacion_ok": "2026-10-12"
+   "fuente": "https://www.bancofalabella.cl/descuentos/otros",
+   "ultima_actualizacion_ok": "2026-10-12",
+   "tarjetas": [
+    {
+     "id": "cmr-clasica",
+     "nombre": "CMR Mastercard Clásica"
+    },
+    {
+     "id": "cmr-premium",
+     "nombre": "CMR Mastercard Premium"
+    },
+    {
+     "id": "cmr-elite",
+     "nombre": "CMR Mastercard Elite"
+    },
+    {
+     "id": "debito",
+     "nombre": "Débito Banco Falabella"
+    }
+   ],
+   "secciones": [
+    "Restaurantes",
+    "Antojos"
+   ]
   },
   "cop": {
    "nombre": "Copec Pay",
    "color": "cop",
-   "fuente": "https://copecpay.cl/",
-   "ultima_actualizacion_ok": "2026-12-02"
+   "fuente": "https://copecpay.cl/beneficios/",
+   "ultima_actualizacion_ok": "2026-12-02",
+   "tarjetas": [
+    {
+     "id": "app",
+     "nombre": "Cuenta / app Copec Pay"
+    },
+    {
+     "id": "mastercard",
+     "nombre": "Tarjeta Copec Pay Mastercard"
+    }
+   ],
+   "secciones": [
+    "Restaurante",
+    "Ruta Sabores"
+   ]
   },
   "ent": {
    "nombre": "Entel",
    "color": "ent",
-   "fuente": "https://conbeneficios.cl/e/entel",
-   "ultima_actualizacion_ok": "2026-12-02"
+   "fuente": "https://www.entel.cl/beneficios",
+   "ultima_actualizacion_ok": "2026-12-02",
+   "tarjetas": [],
+   "secciones": [
+    "Comida",
+    "Tiendas"
+   ]
+  },
+  "itau": {
+   "nombre": "Itaú",
+   "color": "itau",
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "tarjetas": [
+    {
+     "id": "clasica",
+     "nombre": "Crédito Clásica / Gold"
+    },
+    {
+     "id": "platinum",
+     "nombre": "Crédito Platinum"
+    },
+    {
+     "id": "black",
+     "nombre": "Crédito Black"
+    },
+    {
+     "id": "legend",
+     "nombre": "Crédito Legend"
+    },
+    {
+     "id": "debito",
+     "nombre": "Débito / Cuenta"
+    }
+   ],
+   "secciones": [
+    "Ruta gourmet"
+   ]
   }
  },
  "categorias": {
-  "rest": "Restaurantes",
-  "comida": "Comida rápida y café",
-  "bencina": "Bencina",
-  "salud": "Farmacia y salud",
-  "entre": "Entretención",
-  "compras": "Compras",
-  "viajes": "Viajes",
-  "finanzas": "Finanzas"
+  "rest": "Restaurantes y bares",
+  "comida": "Comida rápida, café y delivery",
+  "compras": "Tiendas y marcas"
  },
  "beneficios": [
   {
@@ -76,7 +167,13 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 0,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "bch-abrasas-0",
@@ -102,7 +199,13 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 0,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "bch-abtao-1",
@@ -164,7 +267,13 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 0,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "bch-brunapoli-0",
@@ -198,7 +307,12 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 0,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "bch-entel-equipos-y-planes-diario",
@@ -315,7 +429,19 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 0,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": [
+    "black",
+    "clasica",
+    "infinite",
+    "platinum",
+    "signature"
+   ]
   },
   {
    "id": "bch-restaurantes-platinum-4",
@@ -341,71 +467,15 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 0,
    "origen": "semilla",
-   "direcciones": []
-  },
-  {
-   "id": "cop-all-accor-diario",
-   "proveedor": "cop",
-   "comercio": "ALL Accor",
-   "categoria": "viajes",
-   "descuento": "hasta 25%",
-   "descuento_valor": 25,
-   "detalle": "Hasta 25% de descuento en hoteles ibis, Pullman, Novotel y Mercure con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-avis-rent-a-car-diario",
-   "proveedor": "cop",
-   "comercio": "AVIS Rent a Car",
-   "categoria": "viajes",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento en arriendo de autos obteniendo código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "como_usar": "",
+   "modo": [
+    "presencial"
    ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
+   "tarjetas_ids": [
+    "platinum",
+    "signature"
+   ]
   },
   {
    "id": "cop-blue-express-diario",
@@ -437,7 +507,13 @@
    "ultimo_visto": "2026-11-30",
    "verificado": null,
    "ausencias": 1,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "cop-buffalo-waffles-diario",
@@ -491,7 +567,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
+   ],
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-colloky-diario",
@@ -523,65 +607,14 @@
    "ultimo_visto": "2026-12-02",
    "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
-  },
-  {
-   "id": "cop-copec-2",
-   "proveedor": "cop",
-   "comercio": "Copec",
-   "categoria": "bencina",
-   "descuento": "Cupón sorpresa",
-   "descuento_valor": null,
-   "detalle": "Activa tu cupón sorpresa exclusivo los días miércoles a través de la app Copec y descubre qué descuento te espera.",
-   "dias": [
-    2
-   ],
-   "tarjetas": "App Copec",
-   "tope": null,
-   "canal": "App",
-   "cadena": true,
    "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://ww2.copec.cl/personas/promociones",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-02",
-   "verificado": "2026-12-02",
-   "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-copec-diario",
-   "proveedor": "cop",
-   "comercio": "Copec",
-   "categoria": "bencina",
-   "descuento": "$10/L",
-   "descuento_valor": null,
-   "detalle": "Descuento de $10 por litro en combustible todos los días pagando con la cuenta digital Copec Pay desde la app Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "como_usar": "",
+   "modo": [
+    "online"
    ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "App",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://copecpay.cl/",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": "2026-12-02",
-   "ausencias": 0,
-   "origen": "scraper"
+   "tarjetas_ids": [
+    "app"
+   ]
   },
   {
    "id": "cop-dr-pet-0",
@@ -607,124 +640,12 @@
    "ultimo_visto": "2026-11-30",
    "verificado": null,
    "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-happyland-diario",
-   "proveedor": "cop",
-   "comercio": "Happyland",
-   "categoria": "entre",
-   "descuento": "20 jugadas gratis",
-   "descuento_valor": null,
-   "detalle": "Carga o recarga $22.000 y lleva 20 jugadas gratis para socios Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
    ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Presencial",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [
-    {
-     "nombre": "Happyland",
-     "direccion": "Avenida Concha y Toro 1149, Puente Alto",
-     "lat": -33.599175,
-     "lng": -70.576245,
-     "aprox": false
-    },
-    {
-     "nombre": "HappyLand",
-     "direccion": "Avenida Vicuña Mackenna Oriente 7110, La Florida",
-     "lat": -33.517175,
-     "lng": -70.597452,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Avenida Bernardo O'Higgins 581",
-     "lat": -33.369034,
-     "lng": -70.729423,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Avenida Américo Vespucio 1501",
-     "lat": -33.516997,
-     "lng": -70.716688,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Happyland",
-     "lat": -33.453706,
-     "lng": -70.681979,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Providencia",
-     "lat": -33.418215,
-     "lng": -70.606478,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Avenida Américo Vespucio 1737, Huechuraba",
-     "lat": -33.365014,
-     "lng": -70.678723,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "La Reina",
-     "lat": -33.452214,
-     "lng": -70.568539,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland Park",
-     "direccion": "Avenida Américo Vespucio, Cerrillos",
-     "lat": -33.515745,
-     "lng": -70.716923,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Happyland",
-     "lat": -33.415923,
-     "lng": -70.541113,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland Adventure",
-     "direccion": "Las Condes",
-     "lat": -33.39033,
-     "lng": -70.546112,
-     "aprox": false
-    },
-    {
-     "nombre": "Happyland",
-     "direccion": "Happyland",
-     "lat": -33.569717,
-     "lng": -70.556889,
-     "aprox": false
-    }
-   ],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
+   "tarjetas_ids": []
   },
   {
    "id": "cop-houm-diario",
@@ -756,7 +677,12 @@
    "ultimo_visto": "2026-11-30",
    "verificado": null,
    "ausencias": 1,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "cop-kobo-diario",
@@ -788,39 +714,15 @@
    "ultimo_visto": "2026-12-02",
    "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
-  },
-  {
-   "id": "cop-mc-parking-diario",
-   "proveedor": "cop",
-   "comercio": "Mc Parking",
-   "categoria": "viajes",
-   "descuento": "25%",
-   "descuento_valor": 25,
-   "detalle": "25% de descuento en el total de estadía a través de reservas en la web.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": false,
    "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
+   ],
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-mercado-libre-diario",
@@ -852,7 +754,14 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
+   ],
+   "tarjetas_ids": [
+    "app"
+   ]
   },
   {
    "id": "cop-minami-sushi-diario",
@@ -884,70 +793,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-mis-ganancias-diario",
-   "proveedor": "cop",
-   "comercio": "Mis Ganancias",
-   "categoria": "finanzas",
-   "descuento": "6% anual",
-   "descuento_valor": 6,
-   "detalle": "Rentabilidad diaria sobre saldos de $40.000 a $2.000.000; 4% anual sobre el excedente.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
    ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "App Copec",
-   "cadena": false,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": "2026-10-04",
-   "fuente": "https://copecpay.cl/",
-   "primer_visto": "2026-10-04",
-   "direcciones": [],
-   "nota": "Ejemplo de beneficio manual: nunca se da de baja por ausencia. Edita o borra.",
-   "origen": "manual",
-   "estado": "activo"
-  },
-  {
-   "id": "cop-mitta-rent-a-car-diario",
-   "proveedor": "cop",
-   "comercio": "MITTA Rent a Car",
-   "categoria": "viajes",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento en tu próximo arriendo de auto y cupón de $50/lt de descuento en combustible para socios Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-mudango-diario",
@@ -979,7 +833,13 @@
    "ultimo_visto": "2026-11-30",
    "verificado": null,
    "ausencias": 1,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "cop-nutrisco-diario",
@@ -1011,7 +871,14 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
+   ],
+   "tarjetas_ids": [
+    "app"
+   ]
   },
   {
    "id": "cop-opaline-diario",
@@ -1043,7 +910,14 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
+   ],
+   "tarjetas_ids": [
+    "app"
+   ]
   },
   {
    "id": "cop-papa-johns-diario",
@@ -1075,176 +949,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-parking-express-diario",
-   "proveedor": "cop",
-   "comercio": "Parking Express",
-   "categoria": "viajes",
-   "descuento": "25%",
-   "descuento_valor": 25,
-   "detalle": "25% de descuento en reservas de estacionamiento con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
    ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": false,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-parking-rio-clarillo-diario",
-   "proveedor": "cop",
-   "comercio": "Parking Rio Clarillo",
-   "categoria": "viajes",
-   "descuento": "25%",
-   "descuento_valor": 25,
-   "detalle": "25% de descuento en reservas de estacionamiento con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": false,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-petrizzio-diario",
-   "proveedor": "cop",
-   "comercio": "PETRIZZIO",
-   "categoria": "salud",
-   "descuento": "20%",
-   "descuento_valor": 20,
-   "detalle": "20% de descuento en toda la web www.petrizzio.cl con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": false,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-pichara-3",
-   "proveedor": "cop",
-   "comercio": "Pichara",
-   "categoria": "salud",
-   "descuento": "20%",
-   "descuento_valor": 20,
-   "detalle": "20% de descuento los días jueves en toda la web www.pichara.cl.",
-   "dias": [
-    3
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-rally-kart-diario",
-   "proveedor": "cop",
-   "comercio": "Rally Kart",
-   "categoria": "entre",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento en Rally Kart pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "Presencial",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [
-    {
-     "nombre": "Rally Kart",
-     "direccion": "Rally Kart",
-     "lat": -33.570825,
-     "lng": -70.55798,
-     "aprox": false
-    },
-    {
-     "nombre": "Rally Karting",
-     "direccion": "Rally Karting",
-     "lat": -33.331285,
-     "lng": -70.701434,
-     "aprox": false
-    }
-   ],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": "2026-12-02",
-   "ausencias": 0,
-   "origen": "scraper"
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-rappi-diario",
@@ -1276,7 +989,14 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "app"
+   ],
+   "tarjetas_ids": [
+    "app"
+   ]
   },
   {
    "id": "cop-relativo-diario",
@@ -1308,7 +1028,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
+   ],
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-street-wrap-diario",
@@ -1332,15 +1060,7 @@
    "canal": null,
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [
-    {
-     "nombre": "Street Wrap",
-     "direccion": "Catedral 1275",
-     "lat": -33.437674,
-     "lng": -70.655165,
-     "aprox": false
-    }
-   ],
+   "ubicaciones": [],
    "vigencia_hasta": null,
    "fuente": "https://www.fullcopec.cl/otros-beneficios",
    "estado": "activo",
@@ -1348,7 +1068,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
+   ],
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-sushi-ryge-diario",
@@ -1380,7 +1108,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
+   ],
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-takoi-diario",
@@ -1412,103 +1148,15 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-transvip-diario",
-   "proveedor": "cop",
-   "comercio": "TRANSVIP",
-   "categoria": "viajes",
-   "descuento": "10%",
-   "descuento_valor": 10,
-   "detalle": "10% de descuento en reservas de traslados con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [
+    "app"
    ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-tur-com-diario",
-   "proveedor": "cop",
-   "comercio": "Tur.com",
-   "categoria": "viajes",
-   "descuento": "20%",
-   "descuento_valor": 20,
-   "detalle": "20% de descuento en compras con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": false,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
-  },
-  {
-   "id": "cop-turbus-diario",
-   "proveedor": "cop",
-   "comercio": "TURBUS",
-   "categoria": "viajes",
-   "descuento": "15%",
-   "descuento_valor": 15,
-   "detalle": "15% de descuento en la compra de pasajes con código Full Copec.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Full Copec",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-11-30",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper"
+   "modo": [
+    "presencial",
+    "app"
+   ]
   },
   {
    "id": "cop-yogen-fruz-diario",
@@ -1540,7 +1188,12 @@
    "ultimo_visto": "2026-11-30",
    "verificado": null,
    "ausencias": 1,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-barrio-chicken-0",
@@ -1566,7 +1219,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-biancolatte-diario",
@@ -1598,7 +1256,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-burger-king-2",
@@ -1624,7 +1287,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-castano-diario",
@@ -1741,7 +1409,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-central-55-126",
@@ -1769,96 +1442,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "ent-cinemark-012",
-   "proveedor": "ent",
-   "comercio": "Cinemark",
-   "categoria": "entre",
-   "descuento": "Desde $3.600",
-   "descuento_valor": null,
-   "detalle": "Precios preferenciales en entradas presenciales según tipo de sala los días lunes a miércoles.",
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "tarjetas": "Cliente Entel",
-   "tope": null,
-   "canal": "Presencial",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.entel.cl/beneficios/descuentos/cine/cinemark-presencial",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": "2026-12-02",
-   "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "ent-cinemark-3456",
-   "proveedor": "ent",
-   "comercio": "Cinemark",
-   "categoria": "entre",
-   "descuento": "Desde $4.300",
-   "descuento_valor": null,
-   "detalle": "Precios preferenciales en entradas presenciales según tipo de sala los días jueves a domingo.",
-   "dias": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Cliente Entel",
-   "tope": null,
-   "canal": "Presencial",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.entel.cl/beneficios/descuentos/cine/cinemark-presencial",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": "2026-12-02",
-   "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "ent-cinemark-diario",
-   "proveedor": "ent",
-   "comercio": "Cinemark",
-   "categoria": "entre",
-   "descuento": "Descuento",
-   "descuento_valor": null,
-   "detalle": "Descuentos en entradas y confitería todos los días.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Cliente Entel",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": "2026-12-02",
-   "fuente": "https://www.entel.cl/beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-12-02",
-   "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-doggis-2",
@@ -1969,7 +1558,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-dominos-pizza-6",
@@ -1995,7 +1589,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-dunkin-3",
@@ -2106,7 +1705,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-el-cafe-rosa-013",
@@ -2134,7 +1738,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-entrelagos-diario",
@@ -2166,7 +1775,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-franchute-01",
@@ -2193,7 +1807,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-grds-diario",
@@ -2225,7 +1844,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-green-lab-01256",
@@ -2255,7 +1879,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-juan-maestro-3",
@@ -2281,7 +1910,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-just-burger-0136",
@@ -2346,7 +1980,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-la-barra-de-ccu-diario",
@@ -2378,7 +2017,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-majestic-diario",
@@ -2410,7 +2054,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-oakberry-12",
@@ -2487,7 +2136,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-papa-johns-diario",
@@ -2519,7 +2173,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-roof-burger-03",
@@ -2546,7 +2205,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-starbucks-12",
@@ -2658,7 +2322,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-tarragona-1",
@@ -2769,39 +2438,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "ent-ticketmaster-diario",
-   "proveedor": "ent",
-   "comercio": "Ticketmaster",
-   "categoria": "entre",
-   "descuento": "20%",
-   "descuento_valor": 20,
-   "detalle": "20% de descuento en compra de entradas a través de Ticketmaster.cl para clientes Entel Móvil u Hogar.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Cliente Entel Móvil u Hogar",
-   "tope": null,
-   "canal": "Online",
-   "cadena": false,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": "2026-12-02",
-   "fuente": "https://help.ticketmaster.cl/hc/es-cl/articles/36585076016273-Beneficios-Entel",
-   "estado": "activo",
-   "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-12-02",
-   "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-tommy-beans-1",
@@ -2856,7 +2498,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ent-vina-aromo-diario",
@@ -2888,39 +2535,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "ent-vina-montgras-diario",
-   "proveedor": "ent",
-   "comercio": "Viña MontGras",
-   "categoria": "viajes",
-   "descuento": "15%",
-   "descuento_valor": 15,
-   "detalle": "15% de descuento en enoturismo.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online"
    ],
-   "tarjetas": "Cliente Entel",
-   "tope": null,
-   "canal": "Presencial",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.entel.cl/beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-02",
-   "verificado": "2026-12-02",
-   "ausencias": 0,
-   "origen": "scraper"
+   "tarjetas_ids": []
   },
   {
    "id": "ent-yogen-fruz-diario",
@@ -2952,7 +2572,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "ent-yogurt-life-012",
@@ -2980,7 +2605,12 @@
    "ultimo_visto": "2026-12-02",
    "verificado": "2026-12-02",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "tarjetas_ids": [],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "fal-barrio-chick-en-0",
@@ -3006,7 +2636,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-bianco-latte-1",
@@ -3032,7 +2668,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-boost-2",
@@ -3058,7 +2699,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-caffe-pascucci-0",
@@ -3084,7 +2730,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-carnes-a-punto-0",
@@ -3110,7 +2761,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-churromania-1",
@@ -3136,35 +2792,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "fal-cinemark-012",
-   "proveedor": "fal",
-   "comercio": "Cinemark",
-   "categoria": "entre",
-   "descuento": "Dcto",
-   "descuento_valor": null,
-   "detalle": "Descuento en entradas 2D y 2DXD lunes a miércoles.",
-   "dias": [
-    0,
-    1,
-    2
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
    ],
-   "tarjetas": "CMR Mastercard",
-   "tope": null,
-   "canal": "Presencial y online",
-   "cadena": true,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": null,
-   "fuente": "https://www.bancofalabella.cl/descuentos",
-   "estado": "activo",
-   "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-10-04",
-   "ausencias": 1,
-   "origen": "semilla",
-   "direcciones": []
+   "tarjetas_ids": []
   },
   {
    "id": "fal-club-de-restaurantes-cmr-diario",
@@ -3232,7 +2865,12 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 1,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-doggis-0",
@@ -3343,7 +2981,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-domino-s-pizza-2",
@@ -3369,7 +3013,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-dulcentorno-1",
@@ -3395,7 +3045,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-dunkin-1",
@@ -3421,7 +3076,13 @@
    "ultimo_visto": "2026-10-12",
    "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-emporio-la-rosa-1",
@@ -3439,85 +3100,7 @@
    "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Merced 291, Santiago",
-     "lat": -33.436951,
-     "lng": -70.640698,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "La Reina",
-     "lat": -33.439037,
-     "lng": -70.556823,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Emporio La Rosa",
-     "lat": -33.455101,
-     "lng": -70.593004,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio la Rosa",
-     "direccion": "Emporio la Rosa",
-     "lat": -33.4222,
-     "lng": -70.611319,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Llano Subercaseaux 3519",
-     "lat": -33.486067,
-     "lng": -70.651643,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Emporio La Rosa",
-     "lat": -33.41171,
-     "lng": -70.579503,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Avenida Américo Vespucio 1737, Huechuraba",
-     "lat": -33.365897,
-     "lng": -70.678702,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Avenida Padre Hurtado Sur 875, Las Condes",
-     "lat": -33.414841,
-     "lng": -70.540339,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Armando Cortínez Oriente 1704, Pudahuel",
-     "lat": -33.396926,
-     "lng": -70.791616,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Avenida La Dehesa 1445, Lo Barnechea",
-     "lat": -33.357588,
-     "lng": -70.514525,
-     "aprox": false
-    },
-    {
-     "nombre": "Emporio La Rosa",
-     "direccion": "Las Condes",
-     "lat": -33.403177,
-     "lng": -70.574888,
-     "aprox": false
-    }
-   ],
+   "ubicaciones": [],
    "vigencia_hasta": null,
    "fuente": "https://www.bancofalabella.cl/descuentos",
    "estado": "activo",
@@ -3525,35 +3108,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
-  },
-  {
-   "id": "fal-farmacias-ahumada-056",
-   "proveedor": "fal",
-   "comercio": "Farmacias Ahumada",
-   "categoria": "salud",
-   "descuento": "25%",
-   "descuento_valor": 25,
-   "detalle": "Presencial y online sin tope. En compras online ingresar primeros 6 dígitos de la tarjeta como cupón.",
-   "dias": [
-    0,
-    5,
-    6
-   ],
-   "tarjetas": "Tarjetas Banco Falabella",
-   "tope": "Sin tope",
-   "canal": "Presencial y Online",
-   "cadena": true,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": "2026-10-12",
-   "fuente": "https://www.bancofalabella.cl/cuponeras",
-   "estado": "activo",
-   "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-10-12",
-   "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-juan-maestro-0",
@@ -3579,7 +3139,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-juan-valdez-4",
@@ -3597,92 +3163,7 @@
    "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
-   "ubicaciones": [
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida Providencia 1985, Providencia",
-     "lat": -33.424015,
-     "lng": -70.612658,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Isidora Goyenechea 3000, Las Condes",
-     "lat": -33.413939,
-     "lng": -70.598693,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida Presidente Kennedy 9001",
-     "lat": -33.390103,
-     "lng": -70.546815,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Rosario Norte 530, Las Condes",
-     "lat": -33.404959,
-     "lng": -70.573194,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida José Alcalde Délano",
-     "lat": -33.35942,
-     "lng": -70.543566,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Jean Mermoz 2150, Pudahuel",
-     "lat": -33.40308,
-     "lng": -70.797513,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Jean Mermoz 2150, Pudahuel",
-     "lat": -33.399679,
-     "lng": -70.796187,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida Andrés Bello 2461, Providencia",
-     "lat": -33.418137,
-     "lng": -70.606581,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida Independencia 565, Independencia",
-     "lat": -33.423936,
-     "lng": -70.654489,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Juan Valdez Café",
-     "lat": -33.384556,
-     "lng": -70.531571,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida Padre Hurtado Sur 875, Las Condes",
-     "lat": -33.415613,
-     "lng": -70.539926,
-     "aprox": false
-    },
-    {
-     "nombre": "Juan Valdez Café",
-     "direccion": "Avenida Apoquindo 2730, Las Condes",
-     "lat": -33.417562,
-     "lng": -70.601163,
-     "aprox": false
-    }
-   ],
+   "ubicaciones": [],
    "vigencia_hasta": null,
    "fuente": "https://www.bancofalabella.cl/descuentos",
    "estado": "activo",
@@ -3690,7 +3171,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-just-burger-1",
@@ -3752,7 +3238,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-la-tabla-borderio-1",
@@ -3786,7 +3278,16 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 1,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": [
+    "cmr-clasica",
+    "cmr-elite",
+    "cmr-premium"
+   ]
   },
   {
    "id": "fal-le-vice-1",
@@ -3812,7 +3313,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-leonidas-2",
@@ -3838,7 +3345,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-lovdo-0",
@@ -3864,7 +3377,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "online",
+    "delivery"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-mallplaza-1",
@@ -3905,7 +3424,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-mcdonald-s-0",
@@ -3931,7 +3455,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-miercoles-gourmet-2",
@@ -3957,7 +3486,16 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 1,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": [
+    "cmr-clasica",
+    "cmr-elite",
+    "cmr-premium"
+   ]
   },
   {
    "id": "fal-mr-pretzels-2",
@@ -3991,7 +3529,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-palettas-1",
@@ -4025,7 +3568,12 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-papa-johns-1",
@@ -4051,7 +3599,13 @@
    "ultimo_visto": "2026-10-12",
    "ausencias": 0,
    "origen": "scraper",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "online"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-siete-cortes-diario",
@@ -4091,39 +3645,16 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 1,
    "origen": "semilla",
-   "direcciones": []
-  },
-  {
-   "id": "fal-the-color-run-diario",
-   "proveedor": "fal",
-   "comercio": "The Color Run",
-   "categoria": "entre",
-   "descuento": "15%",
-   "descuento_valor": 15,
-   "detalle": "Descuento en venta general.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Tarjetas Banco Falabella",
-   "tope": null,
-   "canal": null,
-   "cadena": false,
    "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.bancofalabella.cl/descuentos",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-10-12",
-   "verificado": "2026-10-12",
-   "ausencias": 0,
-   "origen": "scraper"
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": [
+    "cmr-clasica",
+    "cmr-elite",
+    "cmr-premium"
+   ]
   },
   {
    "id": "fal-tommy-beans-0",
@@ -4178,7 +3709,13 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "tarjetas_ids": []
   },
   {
    "id": "fal-velvet-bakery-2",
@@ -4204,7 +3741,16 @@
    "ultimo_visto": "2026-10-04",
    "ausencias": 1,
    "origen": "semilla",
-   "direcciones": []
+   "direcciones": [],
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": [
+    "cmr-clasica",
+    "cmr-elite",
+    "cmr-premium"
+   ]
   },
   {
    "id": "fal-yogen-fruz-2",
@@ -4230,79 +3776,594 @@
    "ultimo_visto": "2026-10-12",
    "verificado": "2026-10-12",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "scraper",
+   "como_usar": "",
+   "modo": [
+    "presencial"
+   ],
+   "tarjetas_ids": []
   },
   {
-   "id": "san-clamor-4",
-   "proveedor": "san",
-   "comercio": "Clamor",
+   "id": "itau-3820-records-bar-1",
+   "proveedor": "itau",
+   "comercio": "3820 Records Bar",
    "categoria": "rest",
    "descuento": "40%",
    "descuento_valor": 40,
-   "detalle": "Válido en local. No acumulable a otras promociones.",
+   "detalle": "Ruta gourmet de Itaú (martes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
    "dias": [
-    4
+    1
    ],
-   "tarjetas": "Tarjetas de Crédito Santander",
-   "tope": "$40.000",
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
    "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
    "cadena": false,
    "direcciones": [
-    "Tenderini 159, Santiago"
+    "Vitacura"
    ],
-   "ubicaciones": [
-    {
-     "nombre": "Tenderini 159",
-     "direccion": "159, Paseo Tenderini, Santiago, Provincia de Santiago",
-     "lat": -33.440911,
-     "lng": -70.647142,
-     "aprox": true
-    }
-   ],
+   "ubicaciones": [],
    "vigencia_hasta": null,
-   "fuente": "https://panguiapp.com/bancos/santander",
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
    "estado": "activo",
-   "primer_visto": "2026-11-02",
-   "ultimo_visto": "2026-11-02",
-   "verificado": "2026-11-02",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "semilla"
   },
   {
-   "id": "san-zulu-3",
-   "proveedor": "san",
-   "comercio": "Zulu",
+   "id": "itau-bar-la-santoria-1",
+   "proveedor": "itau",
+   "comercio": "Bar La Santoría",
    "categoria": "rest",
-   "descuento": "50%",
-   "descuento_valor": 50,
-   "detalle": "Válido para consumo en local. Se excluyen propinas, menús y happy hours. No acumulable con otras promociones.",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (martes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    1
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Providencia"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-capogrossi-2",
+   "proveedor": "itau",
+   "comercio": "Capogrossi",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (miércoles gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Santiago"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-carnal-0",
+   "proveedor": "itau",
+   "comercio": "Carnal",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (lunes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-la-campina-cocina-francesa-2",
+   "proveedor": "itau",
+   "comercio": "La Campiña Cocina Francesa",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (miércoles gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Lo Barnechea"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-la-cocina-de-javier-3",
+   "proveedor": "itau",
+   "comercio": "La Cocina de Javier",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (jueves gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
    "dias": [
     3
    ],
-   "tarjetas": "Tarjetas de Crédito Santander American Express",
-   "tope": "$50.000",
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
    "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
    "cadena": false,
    "direcciones": [
-    "Alonso de Córdova 2337, Vitacura"
+    "Vitacura"
    ],
-   "ubicaciones": [
-    {
-     "nombre": "Alonso de Córdova 2337",
-     "direccion": "Alonso de Córdova, Lo Castillo, Vitacura, Santiago, Provincia de Santiago",
-     "lat": -33.401434,
-     "lng": -70.596125,
-     "aprox": true
-    }
-   ],
+   "ubicaciones": [],
    "vigencia_hasta": null,
-   "fuente": "https://panguiapp.com/bancos/santander",
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
    "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-11-02",
-   "verificado": "2026-11-02",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
    "ausencias": 0,
-   "origen": "scraper"
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-la-fabbrica-0",
+   "proveedor": "itau",
+   "comercio": "La Fábbrica",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (lunes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Santiago"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-la-maestranza-3",
+   "proveedor": "itau",
+   "comercio": "La Maestranza",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (jueves gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    3
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Santiago"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-la-vinoteca-5",
+   "proveedor": "itau",
+   "comercio": "La Vinoteca",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (sábado gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    5
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Santiago"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-miscelaneo-restobar-4",
+   "proveedor": "itau",
+   "comercio": "Misceláneo Restobar",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (viernes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta black en el local.",
+   "dias": [
+    4
+   ],
+   "tarjetas": "Tarjeta Black",
+   "tarjetas_ids": [
+    "black"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-moscowa-restobar-3",
+   "proveedor": "itau",
+   "comercio": "Moscowa Restobar",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (jueves gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    3
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Providencia"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-pizzeria-popular-2",
+   "proveedor": "itau",
+   "comercio": "Pizzería Popular",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (miércoles gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-tanaka-1",
+   "proveedor": "itau",
+   "comercio": "Tanaka",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (martes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    1
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Santiago"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-the-crust-2",
+   "proveedor": "itau",
+   "comercio": "The Crust",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (miércoles gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-tributo-2",
+   "proveedor": "itau",
+   "comercio": "Tributo",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (miércoles gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Vitacura"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
+  },
+  {
+   "id": "itau-uncle-fletch-0",
+   "proveedor": "itau",
+   "comercio": "Uncle Fletch",
+   "categoria": "rest",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "Ruta gourmet de Itaú (lunes gourmet). Confirma condiciones y tope en itaubeneficios.cl.",
+   "como_usar": "Paga con tu tarjeta legend en el local.",
+   "dias": [
+    0
+   ],
+   "tarjetas": "Tarjeta Legend",
+   "tarjetas_ids": [
+    "legend"
+   ],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial"
+   ],
+   "seccion": "Ruta gourmet",
+   "cadena": false,
+   "direcciones": [
+    "Santiago"
+   ],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "verificado": null,
+   "fuente": "https://itaubeneficios.cl/beneficios/beneficios-y-descuentos/",
+   "estado": "activo",
+   "primer_visto": "2026-12-15",
+   "ultimo_visto": "2026-12-15",
+   "ausencias": 0,
+   "origen": "semilla"
   }
- ]
+ ],
+ "modos": {
+  "presencial": "En el local",
+  "online": "En el sitio web",
+  "delivery": "Delivery",
+  "app": "Con la app"
+ }
 }

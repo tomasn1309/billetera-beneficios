@@ -93,3 +93,38 @@ def test_salta_modelo_sin_cuota(monkeypatch):
     assert ex._gemini("hola", H()) == [{"comercio": "X"}]
     assert "gemini-9-flash" in usados[0] and "gemini-8-flash" in usados[1]
     assert ex._gemini("otra", H()) and "gemini-9-flash" not in usados[2]   # recuerda que estaba agotado
+
+
+def test_rescata_json_cortado():
+    from pipeline.extract import parse_json_text
+    cortado = '{"beneficios": [{"comercio": "A", "descuento": "10%"}, {"comercio": "B", "descuento": "20%"}, {"comercio": "C", "desc'
+    assert [x["comercio"] for x in parse_json_text(cortado)] == ["A", "B"]
+    assert parse_json_text("sin json") == []
+
+
+def test_chunks_etiqueta_seccion_y_json():
+    pages = [Page("https://x/a", True, "Sabores " * 30, seccion="Sabores"), Page("https://x/api", True, '{"a": 1}' * 40, seccion="Sabores", tipo="json")]
+    c = "".join(chunks(pages))
+    assert "SECCIÓN: Sabores" in c and "DATOS JSON" in c
+
+
+def test_un_bloque_fallido_no_tira_a_los_demas(monkeypatch):
+    import pipeline.extract as ex
+    monkeypatch.setattr(ex, "CHUNK", 300)
+    llamadas = []
+
+    def falso(prompt, http=None):
+        llamadas.append(1)
+        if len(llamadas) == 1:
+            raise RuntimeError("sin cuota")
+        return [{"comercio": "X"}]
+
+    monkeypatch.setattr(ex, "_gemini", falso)
+    diag = {}
+    pages = [Page("u1", True, "a" * 250), Page("u2", True, "b" * 250)]
+    out = ex.extract(pages, "F", "t", "2026-10-12", motor="gemini", diag=diag)
+    assert out == [{"comercio": "X"}] and diag["bloques_fallidos"] == 1
+    monkeypatch.setattr(ex, "_gemini", lambda p, h=None: (_ for _ in ()).throw(RuntimeError("todo mal")))
+    import pytest
+    with pytest.raises(RuntimeError):
+        ex.extract(pages, "F", "t", "2026-10-12", motor="gemini")

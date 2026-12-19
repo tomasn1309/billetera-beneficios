@@ -12,9 +12,9 @@ import time
 from typing import Any, Iterable
 
 from .fetch import Page
-from .models import CATEGORIAS
+from .models import CATEGORIAS, MODOS
 
-CHUNK = 30000
+CHUNK = 45000
 # Motor de extracción: "gemini" (gratis con una key de Google AI Studio) o "anthropic" (pagado).
 # Por defecto usa el que tenga key disponible, prefiriendo Gemini.
 GEMINI_MODEL = os.environ.get("BB_GEMINI_MODEL", "")  # vacío = elegir automáticamente
@@ -23,49 +23,57 @@ GEMINI_RESPALDO = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lit
 ANTHROPIC_MODEL = os.environ.get("BB_MODEL", "claude-sonnet-5-5")
 GEMINI_PAUSA_S = float(os.environ.get("BB_GEMINI_PAUSA", "7"))  # respeta ~10 solicitudes/minuto del plan gratis
 
+_PROPS = {
+    "comercio": {"type": "string", "description": "Nombre del comercio o marca, sin el porcentaje."},
+    "categoria": {"type": "string", "enum": list(CATEGORIAS) + ["otra"]},
+    "descuento": {"type": "string", "description": "Muy corto: '40%', 'hasta 30%', '2x1', '6 cuotas s/i'."},
+    "detalle": {"type": "string", "description": "Una o dos frases con condiciones clave (horario, exclusiones, qué incluye)."},
+    "como_usar": {"type": "string", "description": "Cómo se aprovecha, en una frase: 'Paga con tu tarjeta en el local', 'Pide por Rappi con el código X', 'Activa el cupón en la App Entel y muéstralo en caja'."},
+    "modo": {"type": "array", "items": {"type": "string", "enum": list(MODOS)},
+             "description": "presencial = en el local; online = comprando en el sitio web del comercio; delivery = pedido a domicilio; app = hay que activar/mostrar el beneficio en la app del banco o de Entel."},
+    "dias": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 6},
+             "description": "0=lunes … 6=domingo. Todos si aplica todos los días."},
+    "tarjetas": {"type": "string", "description": "Qué tarjetas o tipo de cliente lo obtienen, con las palabras de la página (p. ej. 'Tarjetas Black y Legend'). Vacío si aplica a todas."},
+    "tope": {"type": ["string", "null"]},
+    "canal": {"type": ["string", "null"], "description": "Presencial, Online, Delivery, App, o combinación."},
+    "vigencia_hasta": {"type": ["string", "null"], "description": "YYYY-MM-DD si la página lo indica."},
+    "cadena": {"type": "boolean", "description": "true si aplica en muchos locales de una cadena."},
+    "direcciones": {"type": "array", "items": {"type": "string"},
+                    "description": "Direcciones o locales específicos con comuna, si la página los nombra (centros comerciales incluidos)."},
+    "region_metropolitana": {"type": "boolean", "description": "false si es solo para regiones fuera de Santiago."},
+    "seccion": {"type": ["string", "null"], "description": "Sección del sitio de donde salió (la que indica el bloque)."},
+    "url": {"type": ["string", "null"], "description": "URL de la página donde aparece."},
+}
 TOOL = {
     "name": "registrar_beneficios",
     "description": "Registra los beneficios vigentes encontrados en las páginas.",
     "input_schema": {
         "type": "object",
-        "properties": {
-            "beneficios": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "comercio": {"type": "string", "description": "Nombre del comercio o programa, sin el porcentaje."},
-                        "categoria": {"type": "string", "enum": list(CATEGORIAS)},
-                        "descuento": {"type": "string", "description": "Muy corto: '40%', 'hasta 30%', '$100/L', '6 cuotas s/i', '2x1'."},
-                        "detalle": {"type": "string", "description": "Una o dos frases con condiciones clave (horario, exclusiones, cómo activarlo)."},
-                        "dias": {"type": "array", "items": {"type": "integer", "minimum": 0, "maximum": 6},
-                                 "description": "0=lunes … 6=domingo. Todos si aplica todos los días."},
-                        "tarjetas": {"type": "string", "description": "Qué tarjeta o tipo de cliente lo obtiene."},
-                        "tope": {"type": ["string", "null"]},
-                        "canal": {"type": ["string", "null"], "description": "Presencial, Online, App, o combinación."},
-                        "online": {"type": "boolean"},
-                        "vigencia_hasta": {"type": ["string", "null"], "description": "YYYY-MM-DD si la página lo indica."},
-                        "cadena": {"type": "boolean", "description": "true si aplica en muchos locales de una cadena."},
-                        "direcciones": {"type": "array", "items": {"type": "string"},
-                                        "description": "Direcciones o locales específicos con comuna, si la página los nombra."},
-                        "region_metropolitana": {"type": "boolean", "description": "false si es solo para regiones fuera de Santiago."},
-                        "url": {"type": ["string", "null"], "description": "URL de la página donde aparece."},
-                    },
-                    "required": ["comercio", "categoria", "descuento", "dias", "tarjetas"],
-                },
-            }
-        },
+        "properties": {"beneficios": {"type": "array", "items": {
+            "type": "object", "properties": _PROPS,
+            "required": ["comercio", "categoria", "descuento", "dias", "modo"]}}},
         "required": ["beneficios"],
     },
 }
 
 PROMPT = """Eres un extractor de datos. Hoy es {hoy}. Abajo está el texto de páginas públicas de beneficios de {proveedor}.
-El usuario tiene: {tarjetas}.
+Cada bloque dice de qué SECCIÓN del sitio viene. Solo interesan estas secciones: {secciones}.
+Tarjetas posibles del usuario: {tarjetas}.
 
-Extrae SOLO beneficios concretos y vigentes (descuentos, cashback, cuotas sin interés, rebajas en combustible, etc.) que el usuario pueda usar.
-- Ignora beneficios ya vencidos, menús de navegación, publicidad de productos financieros y requisitos legales genéricos.
-- Si un mismo comercio tiene condiciones distintas según el día, registra una fila por cada combinación.
+Extrae SOLO beneficios concretos y vigentes de comida y tiendas de consumo, uno por comercio y condición.
+Categorías (campo categoria):
+- rest: restaurantes, bares, restobares y cafés con carta de cocina.
+- comida: comida rápida, cafeterías, heladerías, panaderías, pastelerías y apps o servicios de delivery de comida.
+- compras: tiendas de ropa, calzado, tecnología, hogar y deporte, supermercados, farmacias y marcas de consumo.
+- otra: cualquier otra cosa (viajes, bencina, salud, entretención, seguros, servicios financieros, cuotas sin una tienda concreta).
+Reglas:
+- Ignora lo vencido, menús de navegación, publicidad de productos financieros y requisitos legales genéricos.
+- Si un mismo comercio tiene condiciones distintas según el día o la tarjeta, registra una fila por cada combinación.
+- "modo": cómo se aprovecha (presencial, online, delivery, app). Si la página no lo dice, deduce solo lo evidente.
+- "como_usar": una frase práctica con el paso que debe hacer el usuario.
+- "tarjetas": copia lo que diga la página sobre qué tarjetas o clientes califican; vacío si no distingue.
 - Si la página dice "todos los días" o no menciona días, usa los 7 días.
+- Los bloques "DATOS JSON" son respuestas internas del sitio: úsalas como fuente de datos igual que el texto.
 - No inventes datos: si algo no aparece, déjalo vacío o null.
 {salida}
 
@@ -77,10 +85,12 @@ def chunks(pages: Iterable[Page]) -> list[str]:
     for p in pages:
         if not p.ok or len(p.text.strip()) < 80:
             continue
-        block = f"=== {p.url} ===\n{p.text.strip()}\n\n"
+        sec = f"SECCIÓN: {p.seccion} · " if p.seccion else ""
+        tipo = "DATOS JSON " if getattr(p, "tipo", "html") == "json" else ""
+        block = f"=== {tipo}{sec}{p.url} ===\n{p.text.strip()}\n\n"
         while len(block) > CHUNK:  # páginas enormes se parten
             out.append(block[:CHUNK])
-            block = f"=== {p.url} (cont.) ===\n" + block[CHUNK - 1500:]
+            block = f"=== {tipo}{sec}{p.url} (cont.) ===\n" + block[CHUNK - 1500:]
         if len(cur) + len(block) > CHUNK and cur:
             out.append(cur)
             cur = ""
@@ -103,7 +113,7 @@ def parse_tool_response(content: list[Any]) -> list[dict]:
 
 SALIDA_TOOL = "Llama a la herramienta registrar_beneficios una sola vez con todos los resultados."
 SALIDA_JSON = ('Responde SOLO con un objeto JSON de la forma {"beneficios": [ ... ]}, donde cada elemento tiene estos campos: '
-               + json.dumps(TOOL["input_schema"]["properties"]["beneficios"]["items"]["properties"], ensure_ascii=False))
+               + json.dumps(_PROPS, ensure_ascii=False))
 
 
 def backend() -> str:
@@ -117,12 +127,34 @@ def backend() -> str:
     raise RuntimeError("Falta GEMINI_API_KEY (gratis en aistudio.google.com) o ANTHROPIC_API_KEY.")
 
 
+def _rescatar(text: str) -> list[dict]:
+    """Si la respuesta se cortó a la mitad, recupera los beneficios que sí quedaron completos."""
+    i = text.find("[", text.find('"beneficios"'))
+    if i < 0:
+        return []
+    dec, out, pos = json.JSONDecoder(), [], i + 1
+    sep = re.compile(r"\s*,?\s*")
+    while True:
+        pos = sep.match(text, pos).end()
+        if pos >= len(text) or text[pos] != "{":
+            break
+        try:
+            obj, pos = dec.raw_decode(text, pos)
+        except json.JSONDecodeError:
+            break
+        out.append(obj)
+    return out
+
+
 def parse_json_text(text: str) -> list[dict]:
-    """Lee {"beneficios": [...]} aunque venga envuelto en ```json ... ``` o con texto alrededor."""
+    """Lee {"beneficios": [...]} aunque venga envuelto en ```json ... ```, con texto alrededor o cortado."""
     start, end = text.find("{"), text.rfind("}")
     if start < 0 or end < start:
         return []
-    obj = json.loads(text[start:end + 1])
+    try:
+        obj = json.loads(text[start:end + 1])
+    except json.JSONDecodeError:
+        return _rescatar(text[start:])
     return list(obj.get("beneficios", [])) if isinstance(obj, dict) else []
 
 
@@ -162,16 +194,25 @@ def _espera_sugerida(body: str, defecto: float) -> float:
 
 def _gemini(prompt: str, http=None) -> list[dict]:
     import httpx
-    http = http or httpx.Client(timeout=180)
+    http = http or httpx.Client(timeout=httpx.Timeout(150, connect=20))
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1, "maxOutputTokens": 16000}}
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1, "maxOutputTokens": 24000}}
     ultimo = "sin respuesta"
     for modelo in _gemini_modelos(http):
         if modelo in _agotados:
             continue
+        # los modelos 2.5 "piensan" antes de responder y eso era lo que se pasaba de tiempo: se apaga
+        cuerpo = body if "2.5" not in modelo else {**body, "generationConfig": {**body["generationConfig"], "thinkingConfig": {"thinkingBudget": 0}}}
         for intento in range(3):
-            r = http.post(f"{GEMINI_BASE}/models/{modelo}:generateContent",
-                          headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, json=body)
+            try:
+                r = http.post(f"{GEMINI_BASE}/models/{modelo}:generateContent",
+                              headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, json=cuerpo)
+            except httpx.TimeoutException as e:
+                ultimo = f"{modelo} sin respuesta a tiempo ({type(e).__name__})"
+                print(f"    Gemini {ultimo}", flush=True)
+                if intento == 1:
+                    break        # dos timeouts seguidos: probar otro modelo
+                continue
             if r.status_code == 200:
                 data = r.json()
                 parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
@@ -207,11 +248,25 @@ def _anthropic(prompt: str, client=None) -> list[dict]:
     return parse_tool_response(msg.content)
 
 
-def extract(pages: list[Page], proveedor: str, tarjetas: str, hoy: str, client=None, motor: str | None = None) -> list[dict]:
+def extract(pages: list[Page], proveedor: str, tarjetas: str, hoy: str, client=None, motor: str | None = None,
+            secciones: list[str] | None = None, diag: dict | None = None) -> list[dict]:
+    """Extrae beneficios de las páginas. Un bloque que falla no tira abajo a los demás; solo si
+    fallan todos se levanta el error (para que el proveedor se reporte como caído)."""
     motor = motor or ("anthropic" if client is not None else backend())
     items: list[dict] = []
-    for text in chunks(pages):
+    errores: list[str] = []
+    bloques = chunks(pages)
+    for i, text in enumerate(bloques, 1):
         salida = SALIDA_TOOL if motor == "anthropic" else SALIDA_JSON
-        prompt = PROMPT.format(hoy=hoy, proveedor=proveedor, tarjetas=tarjetas, paginas=text, salida=salida)
-        items.extend(_anthropic(prompt, client) if motor == "anthropic" else _gemini(prompt, client))
+        prompt = PROMPT.format(hoy=hoy, proveedor=proveedor, tarjetas=tarjetas, paginas=text, salida=salida,
+                               secciones=", ".join(secciones) if secciones else "las de comida y tiendas")
+        try:
+            items.extend(_anthropic(prompt, client) if motor == "anthropic" else _gemini(prompt, client))
+        except Exception as e:  # noqa: BLE001
+            errores.append(f"bloque {i}/{len(bloques)}: {type(e).__name__}: {e}"[:300])
+            print(f"    {errores[-1]}", flush=True)
+    if diag is not None:
+        diag.update(bloques=len(bloques), bloques_fallidos=len(errores), errores_extractor=errores, extraidos_brutos=len(items))
+    if bloques and len(errores) == len(bloques):
+        raise RuntimeError("; ".join(errores)[:400])
     return items

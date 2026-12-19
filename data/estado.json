@@ -1,29 +1,24 @@
 {
  "proveedores": {
   "bch": {
-   "fallas_consecutivas": 12,
+   "fallas_consecutivas": 11,
    "ultimo_error": "ReadTimeout: The read operation timed out"
   },
-  "san": {
-   "fallas_consecutivas": 7,
-   "ultimo_error": "ninguna página descargó (https://banco.santander.cl/beneficios: HTTP 403; https://banco.santander.cl/beneficios/descuentos-restaurantes: HTTP 403; https://panguiapp.com/bancos/santander: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://panguiapp.com/bancos/santander\nCall log:\n  - navigating to \"https://panguiapp.com/bancos/santander\", waiting until \"domcontentloaded\"\n)",
-   "ultimo_ok": "2026-11-02"
-  },
   "fal": {
-   "fallas_consecutivas": 10,
-   "ultimo_error": "JSONDecodeError: Expecting ',' delimiter: line 66 column 6 (char 2111)",
+   "fallas_consecutivas": 9,
+   "ultimo_error": "ReadTimeout: The read operation timed out",
    "ultimo_ok": "2026-10-12"
   },
   "cop": {
-   "fallas_consecutivas": 2,
-   "ultimo_error": "JSONDecodeError: Expecting ',' delimiter: line 50 column 6 (char 1534)",
+   "fallas_consecutivas": 1,
+   "ultimo_error": "JSONDecodeError: Expecting ',' delimiter: line 610 column 6 (char 18865)",
    "ultimo_ok": "2026-12-02"
   },
   "ent": {
-   "fallas_consecutivas": 2,
+   "fallas_consecutivas": 1,
    "ultimo_error": "ReadTimeout: The read operation timed out",
    "ultimo_ok": "2026-12-02"
   }
  },
- "ultima_corrida": "2026-12-15"
+ "ultima_corrida": "2026-12-07"
 }

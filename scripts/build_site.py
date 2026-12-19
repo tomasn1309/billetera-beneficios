@@ -14,8 +14,9 @@ def main() -> None:
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "web", OUT, ignore=shutil.ignore_patterns("config.example.js", "config.js"))
     (OUT / "data").mkdir()
-    for name in ("beneficios.json", "retirados.json"):
-        shutil.copy(ROOT / "data" / name, OUT / "data" / name)
+    for name in ("beneficios.json", "retirados.json", "sucursales.json"):
+        if (ROOT / "data" / name).exists():
+            shutil.copy(ROOT / "data" / name, OUT / "data" / name)
     key = os.environ.get("GOOGLE_MAPS_KEY", "")
     local_cfg = ROOT / "web" / "config.js"
     if not key and local_cfg.exists():

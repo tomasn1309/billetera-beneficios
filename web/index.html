@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
+<link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,6 +23,7 @@
     </div>
     <div class="where">
       <button type="button" class="btn primary" id="locate"><span class="dot" aria-hidden="true"></span>Usar mi ubicación</button>
+      <button type="button" class="btn" id="cardsBtn">Mis tarjetas <b id="cardsCount" class="badge"></b></button>
       <select id="comuna" aria-label="Elegir comuna"></select>
       <span class="status" id="whereStatus" role="status"></span>
     </div>
@@ -29,7 +32,10 @@
   <nav class="week" id="week" aria-label="Elegir día de la semana"></nav>
 
   <div class="filters">
-    <div class="filters" id="provChips" role="group" aria-label="Tarjetas y servicios"></div>
+    <div class="filters" id="provChips" role="group" aria-label="Bancos y servicios"></div>
+  </div>
+  <div class="filters">
+    <div class="filters" id="modeChips" role="group" aria-label="Cómo se usa el beneficio"></div>
     <select id="cat" aria-label="Rubro"></select>
     <input id="q" type="search" placeholder="Buscar comercio" aria-label="Buscar comercio">
     <label class="toggle"><input type="checkbox" id="nearToggle" disabled> Ordenar por cercanía</label>
@@ -42,7 +48,7 @@
 
   <div class="main" id="main" data-view="list">
     <section class="panel listbox" aria-labelledby="listTitle">
-      <div class="listhead"><h2 id="listTitle">Beneficios del día</h2><span id="listCount"></span></div>
+      <div class="listhead"><h2 id="listTitle">Beneficios del día</h2><div class="tabs" id="viewTabs" role="group" aria-label="Agrupar por"></div><span id="listCount"></span></div>
       <div id="list"></div>
     </section>
     <section class="panel mapbox" aria-label="Mapa">
@@ -55,7 +61,7 @@
       </div>
       <div id="map"></div>
       <div class="mapcard" id="mapcard" hidden></div>
-      <div class="mapnote" id="mapNote">Las ubicaciones marcadas como aproximadas indican el mall o la comuna del local. Las cadenas con muchos locales aparecen en la lista con un enlace para buscar el más cercano.</div>
+      <div class="mapnote" id="mapNote">Cada punto es un local con el beneficio; los círculos con número agrupan locales cercanos (acércate para separarlos). El punto oscuro es un centro comercial que reúne varios locales.</div>
     </section>
   </div>
 
@@ -63,9 +69,17 @@
     <span>Datos actualizados el <b id="updated"></b>. Los beneficios cambian cada mes; lo marcado “Confirma en la app” no se pudo verificar en la última revisión.</span>
   </footer>
 </div>
+<dialog id="cardsDlg" class="dlg" aria-labelledby="cardsTitle">
+  <div class="dlg-head"><h2 id="cardsTitle">Mis tarjetas</h2><button type="button" class="btn" id="cardsClose">Listo</button></div>
+  <p class="muted">Marca las tarjetas que tienes en cada banco. Los beneficios que exigen otra tarjeta se ocultan. Si no marcas ninguna, se muestra todo. Se guarda solo en este navegador.</p>
+  <div id="cardsBody"></div>
+  <label class="toggle"><input type="checkbox" id="otras"> Mostrar también los beneficios que no aplican a mis tarjetas</label>
+</dialog>
 <!--/APP-->
 <script src="config.js"></script>
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/markercluster/leaflet.markercluster.js"></script>
+<script src="vendor/gmclusterer/markerclusterer.min.js"></script>
 <script src="map-svg.js"></script>
 <script src="map-leaflet.js"></script>
 <script src="map-google.js"></script>
