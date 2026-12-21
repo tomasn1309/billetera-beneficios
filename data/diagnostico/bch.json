@@ -1,6 +1,6 @@
 {
  "proveedor": "bch",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-21",
  "descarga": {
   "paginas": [
    {
@@ -15,14 +15,14 @@
     "ok": true,
     "tipo": "json",
     "seccion": null,
-    "caracteres": 26363
+    "caracteres": 25669
    },
    {
     "url": "https://sitiospublicos.bancochile.cl/mes-Is-their-sely-Doct-Grangely-In-meet-awayward?d=sitiospublicos.bancochile.cl",
     "ok": true,
     "tipo": "json",
     "seccion": null,
-    "caracteres": 690
+    "caracteres": 714
    }
   ],
   "secciones": {

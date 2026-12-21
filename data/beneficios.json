@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19",
+ "generado": "2026-12-21",
  "proveedores": {
   "bch": {
    "nombre": "Banco de Chile",
@@ -70,7 +70,7 @@
    "nombre": "Copec Pay",
    "color": "cop",
    "fuente": "https://copecpay.cl/beneficios/",
-   "ultima_actualizacion_ok": "2026-12-19",
+   "ultima_actualizacion_ok": "2026-12-21",
    "tarjetas": [
     {
      "id": "app",
@@ -90,7 +90,7 @@
    "nombre": "Entel",
    "color": "ent",
    "fuente": "https://www.entel.cl/beneficios",
-   "ultima_actualizacion_ok": "2026-12-19",
+   "ultima_actualizacion_ok": "2026-12-21",
    "tarjetas": [],
    "secciones": [
     "Comida",
@@ -273,7 +273,8 @@
     "presencial",
     "app"
    ],
-   "tarjetas_ids": []
+   "tarjetas_ids": [],
+   "sucursales_key": "abtao"
   },
   {
    "id": "bch-brunapoli-0",
@@ -485,7 +486,7 @@
    "descuento": "40%",
    "descuento_valor": 40,
    "detalle": "40% de descuento los días miércoles pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "como_usar": "Paga con Copec Pay al realizar tu compra online",
    "dias": [
     2
    ],
@@ -494,20 +495,20 @@
     "app"
    ],
    "tope": null,
-   "canal": "Presencial",
+   "canal": "Online",
    "modo": [
-    "presencial"
+    "online"
    ],
    "seccion": "Restaurante",
-   "cadena": true,
+   "cadena": false,
    "direcciones": [],
    "ubicaciones": [],
    "vigencia_hasta": null,
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -518,8 +519,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días martes y miércoles pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días martes y miércoles.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     1,
     2
@@ -541,8 +542,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -553,8 +554,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días martes y miércoles pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días martes y miércoles.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     1,
     2
@@ -576,8 +577,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -588,8 +589,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento de lunes a viernes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay de lunes a viernes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -614,73 +615,10 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
-  },
-  {
-   "id": "cop-buffalo-waffles-diario",
-   "proveedor": "cop",
-   "comercio": "Buffalo Waffles",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [
-    {
-     "nombre": "Buffalo Waffles",
-     "direccion": "Avenida Pedro de Valdivia 2060, Providencia",
-     "lat": -33.44154,
-     "lng": -70.606642,
-     "aprox": false
-    },
-    {
-     "nombre": "Buffalo Waffles",
-     "direccion": "Merced 313",
-     "lat": -33.43712,
-     "lng": -70.64139,
-     "aprox": false
-    },
-    {
-     "nombre": "Buffalo Waffles Cafe",
-     "direccion": "Avenida Holanda 073, Providencia",
-     "lat": -33.41849,
-     "lng": -70.604456,
-     "aprox": false
-    }
-   ],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ],
-   "sucursales_key": "buffalo-waffles"
   },
   {
    "id": "cop-burger-king-diario",
@@ -718,8 +656,8 @@
    "estado": "activo",
    "primer_visto": "2026-12-19",
    "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -729,8 +667,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días martes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días martes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     1
    ],
@@ -751,49 +689,10 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
-  },
-  {
-   "id": "cop-colloky-diario",
-   "proveedor": "cop",
-   "comercio": "Colloky",
-   "categoria": "compras",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento pagando con Copec Pay en toda la web de Colloky.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-12-02",
-   "ausencias": 1,
-   "origen": "scraper",
-   "direcciones": [],
-   "como_usar": "",
-   "modo": [
-    "online"
-   ],
-   "tarjetas_ids": [
-    "app"
-   ]
   },
   {
    "id": "cop-dynos-restaurant-0123",
@@ -803,7 +702,7 @@
    "descuento": "20%",
    "descuento_valor": 20,
    "detalle": "20% de descuento pagando con Copec Pay de lunes a jueves.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -827,8 +726,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -840,7 +739,7 @@
    "descuento": "20%",
    "descuento_valor": 20,
    "detalle": "20% de descuento pagando con Copec Pay todos los días.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -867,8 +766,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -879,8 +778,8 @@
    "categoria": "comida",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento de lunes a viernes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay de lunes a viernes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -905,8 +804,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -917,8 +816,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento de lunes a viernes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay de lunes a viernes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -943,8 +842,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
    "sucursales_key": "el-hoyo"
@@ -956,8 +855,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento de lunes a viernes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay de lunes a viernes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -982,8 +881,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
    "sucursales_key": "el-valenciano"
@@ -995,8 +894,8 @@
    "categoria": "compras",
    "descuento": "$5.000",
    "descuento_valor": null,
-   "detalle": "Descuento en compras sobre $30.000 en categorías Dermo, Suplementos, Salud Mental y Climaterio. Tope de descuento $5.000.",
-   "como_usar": "Ingresa a farmaloop.cl, usa como cupón el código BIN (primeros 6 dígitos) de tu tarjeta y paga con ella.",
+   "detalle": "Descuento con compra mínima de $30.000 en categorías Dermo, Suplementos, Salud Mental y Climaterio. Tope de descuento $5.000.",
+   "como_usar": "Ingresa el código BIN de tu tarjeta como cupón en farmaloop.cl y paga con tu tarjeta.",
    "dias": [
     0,
     1,
@@ -1013,7 +912,7 @@
    "modo": [
     "online"
    ],
-   "seccion": "Restaurante",
+   "seccion": "Ruta Sabores",
    "cadena": false,
    "direcciones": [],
    "ubicaciones": [],
@@ -1021,8 +920,8 @@
    "fuente": "https://copecpay.cl/beneficios/salud-y-belleza/farmaloop/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1033,8 +932,8 @@
    "categoria": "compras",
    "descuento": "15%",
    "descuento_valor": 15,
-   "detalle": "15% de descuento en la web. No incluye costo de envío y no es acumulable con otras promociones.",
-   "como_usar": "Ingresa a gloopbags.cl, ingresa en el checkout como cupón los primeros 6 dígitos de tu tarjeta y paga con Copec Pay.",
+   "detalle": "Válido en la web de gloopbags.cl. No acumulable con otras promociones o descuentos. Envío no incluido.",
+   "como_usar": "Ingresa a gloopbags.cl, digita los primeros 6 dígitos de tu tarjeta como cupón en el checkout y paga con Copec Pay.",
    "dias": [
     0,
     1,
@@ -1053,7 +952,7 @@
    "modo": [
     "online"
    ],
-   "seccion": "Restaurante",
+   "seccion": "Ruta Sabores",
    "cadena": false,
    "direcciones": [],
    "ubicaciones": [],
@@ -1061,8 +960,8 @@
    "fuente": "https://copecpay.cl/beneficios/ruta-a-la-navidad/gloopbags-navidad/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1073,8 +972,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días miércoles y viernes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días miércoles y viernes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     2,
     4
@@ -1096,8 +995,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1108,8 +1007,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días viernes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días viernes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     4
    ],
@@ -1130,8 +1029,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1165,10 +1064,50 @@
    "estado": "activo",
    "primer_visto": "2026-12-19",
    "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper",
    "sucursales_key": "juan-valdez"
+  },
+  {
+   "id": "cop-juan-valdez-diario",
+   "proveedor": "cop",
+   "comercio": "Juan Valdez",
+   "categoria": "comida",
+   "descuento": "40%",
+   "descuento_valor": 40,
+   "detalle": "40% de descuento en bebidas preparadas pagando con Copec Pay.",
+   "como_usar": "Paga con Copec Pay al comprar online",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": "Copec Pay",
+   "tarjetas_ids": [
+    "app"
+   ],
+   "tope": null,
+   "canal": "Online",
+   "modo": [
+    "online"
+   ],
+   "seccion": "Restaurante",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://copecpay.cl/beneficios/restaurante/",
+   "estado": "activo",
+   "primer_visto": "2026-12-21",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
+   "ausencias": 0,
+   "origen": "scraper"
   },
   {
    "id": "cop-kento-sushi-456",
@@ -1177,8 +1116,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento de viernes a domingo pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay de viernes a domingo.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     4,
     5,
@@ -1201,8 +1140,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1213,8 +1152,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días lunes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días lunes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0
    ],
@@ -1235,50 +1174,10 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
-  },
-  {
-   "id": "cop-kobo-diario",
-   "proveedor": "cop",
-   "comercio": "Kobo",
-   "categoria": "compras",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "verificado": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-04",
-   "ultimo_visto": "2026-12-02",
-   "ausencias": 1,
-   "origen": "scraper",
-   "direcciones": [],
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ]
   },
   {
    "id": "cop-la-vinoteca-0",
@@ -1287,8 +1186,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días lunes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días lunes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0
    ],
@@ -1309,287 +1208,11 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
    "sucursales_key": "la-vinoteca"
-  },
-  {
-   "id": "cop-mercado-libre-diario",
-   "proveedor": "cop",
-   "comercio": "Mercado Libre",
-   "categoria": "compras",
-   "descuento": "20%",
-   "descuento_valor": 20,
-   "detalle": "20% de descuento en compras de supermercado pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://copecpay.cl/",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "modo": [
-    "online"
-   ],
-   "tarjetas_ids": [
-    "app"
-   ]
-  },
-  {
-   "id": "cop-minami-sushi-diario",
-   "proveedor": "cop",
-   "comercio": "Minami Sushi",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ]
-  },
-  {
-   "id": "cop-nutrisco-diario",
-   "proveedor": "cop",
-   "comercio": "Nutrisco",
-   "categoria": "comida",
-   "descuento": "hasta 20%",
-   "descuento_valor": 20,
-   "detalle": "Hasta un 20% de descuento en tu pedido en compras en nutriscomarket.cl pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "modo": [
-    "online"
-   ],
-   "tarjetas_ids": [
-    "app"
-   ]
-  },
-  {
-   "id": "cop-opaline-diario",
-   "proveedor": "cop",
-   "comercio": "Opaline",
-   "categoria": "compras",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento en toda la web de Opaline pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "Online",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "modo": [
-    "online"
-   ],
-   "tarjetas_ids": [
-    "app"
-   ]
-  },
-  {
-   "id": "cop-papa-johns-diario",
-   "proveedor": "cop",
-   "comercio": "Papa Johns",
-   "categoria": "comida",
-   "descuento": "40%",
-   "descuento_valor": 40,
-   "detalle": "40% de descuento en pizzas pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://copecpay.cl/",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ]
-  },
-  {
-   "id": "cop-rappi-diario",
-   "proveedor": "cop",
-   "comercio": "Rappi",
-   "categoria": "comida",
-   "descuento": "$3.000",
-   "descuento_valor": null,
-   "detalle": "Descuento de $3.000 en pedidos sobre $10.000 pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": "App",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://copecpay.cl/",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "modo": [
-    "app"
-   ],
-   "tarjetas_ids": [
-    "app"
-   ]
-  },
-  {
-   "id": "cop-relativo-diario",
-   "proveedor": "cop",
-   "comercio": "Relativo",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ]
   },
   {
    "id": "cop-roof-burger-1",
@@ -1598,8 +1221,8 @@
    "categoria": "comida",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días martes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días martes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     1
    ],
@@ -1620,8 +1243,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1632,13 +1255,15 @@
    "categoria": "comida",
    "descuento": "40%",
    "descuento_valor": 40,
-   "detalle": "40% de descuento los días jueves pagando con la tarjeta física Copec Pay.",
-   "como_usar": "Paga con tu tarjeta física Copec Pay en el local.",
+   "detalle": "40% de descuento pagando con la tarjeta física Copec Pay los días jueves.",
+   "como_usar": "Paga con tu tarjeta física Copec Pay en el local",
    "dias": [
     3
    ],
-   "tarjetas": "tarjeta fisica",
-   "tarjetas_ids": [],
+   "tarjetas": "tarjeta física Copec Pay",
+   "tarjetas_ids": [
+    "app"
+   ],
    "tope": null,
    "canal": "Presencial",
    "modo": [
@@ -1652,8 +1277,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
    "sucursales_key": "streat-burger"
@@ -1665,8 +1290,8 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento los días martes pagando con Copec Pay.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "detalle": "20% de descuento pagando con Copec Pay los días martes.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     1
    ],
@@ -1687,132 +1312,10 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
-  },
-  {
-   "id": "cop-street-wrap-diario",
-   "proveedor": "cop",
-   "comercio": "Street wrap",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ],
-   "sucursales_key": "street-wrap"
-  },
-  {
-   "id": "cop-sushi-ryge-diario",
-   "proveedor": "cop",
-   "comercio": "Sushi Ryge",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ],
-   "sucursales_key": "sushi-ryge"
-  },
-  {
-   "id": "cop-takoi-diario",
-   "proveedor": "cop",
-   "comercio": "Takoi",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento todos los días pagando con Copec Pay.",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": "Copec Pay",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.fullcopec.cl/otros-beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-10-12",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [
-    "app"
-   ],
-   "modo": [
-    "presencial",
-    "app"
-   ]
   },
   {
    "id": "cop-taurus-steakbar-0123",
@@ -1822,7 +1325,7 @@
    "descuento": "20%",
    "descuento_valor": 20,
    "detalle": "20% de descuento pagando con Copec Pay de lunes a jueves.",
-   "como_usar": "Paga con tu Copec Pay en el local.",
+   "como_usar": "Paga con tu tarjeta Copec Pay en el local",
    "dias": [
     0,
     1,
@@ -1846,8 +1349,8 @@
    "fuente": "https://copecpay.cl/beneficios/restaurante/",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
@@ -1858,15 +1361,15 @@
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento los lunes en todo el menú.",
-   "como_usar": "Presenta el cupón desde tu App Entel en el local",
+   "detalle": "30% dcto. los lunes en todo el menú.",
+   "como_usar": "Muestra el beneficio en la App Entel al comprar.",
    "dias": [
     0
    ],
    "tarjetas": "",
    "tarjetas_ids": [],
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "modo": [
     "presencial",
     "app"
@@ -1879,42 +1382,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
    "sucursales_key": "barrio-chick-en"
-  },
-  {
-   "id": "ent-barrio-chicken-0",
-   "proveedor": "ent",
-   "comercio": "Barrio Chicken",
-   "categoria": "comida",
-   "descuento": "30%",
-   "descuento_valor": 30,
-   "detalle": "30% de descuento los lunes en todo el menú.",
-   "dias": [
-    0
-   ],
-   "tarjetas": "Cliente Entel",
-   "tope": null,
-   "canal": null,
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.entel.cl/beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "tarjetas_ids": [],
-   "modo": [
-    "presencial"
-   ]
   },
   {
    "id": "ent-biancolatte-diario",
@@ -1923,7 +1395,7 @@
    "categoria": "comida",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "Descuento válido en tienda.",
+   "detalle": "20% descuento en tienda.",
    "dias": [
     0,
     1,
@@ -1935,7 +1407,7 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -1943,17 +1415,51 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Presenta el cupón desde la App Entel en caja",
+   "como_usar": "Presenta tu beneficio desde la App Entel en la tienda.",
    "modo": [
     "presencial",
     "app"
    ],
    "tarjetas_ids": [],
    "seccion": "Comida"
+  },
+  {
+   "id": "ent-burger-king-12",
+   "proveedor": "ent",
+   "comercio": "Burger King",
+   "categoria": "comida",
+   "descuento": "30%",
+   "descuento_valor": 30,
+   "detalle": "30% descuento todos los martes y miércoles.",
+   "como_usar": "Presenta el cupón activado desde la App Entel en caja.",
+   "dias": [
+    1,
+    2
+   ],
+   "tarjetas": "",
+   "tarjetas_ids": [],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "seccion": "Comida",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.entel.cl/beneficios",
+   "estado": "activo",
+   "primer_visto": "2026-12-21",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
+   "ausencias": 0,
+   "origen": "scraper"
   },
   {
    "id": "ent-burger-king-2",
@@ -1977,8 +1483,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper",
    "como_usar": "Obtén el cupón en la App Entel y preséntalo en el local",
    "tarjetas_ids": [],
@@ -1993,9 +1499,9 @@
    "proveedor": "ent",
    "comercio": "Castaño",
    "categoria": "comida",
-   "descuento": "Berlín a $100",
-   "descuento_valor": null,
-   "detalle": "Berlín a $100 al comprar un café mediano.",
+   "descuento": "25%",
+   "descuento_valor": 25,
+   "detalle": "25% de dcto. en el total de tu boleta.",
    "dias": [
     0,
     1,
@@ -2007,7 +1513,7 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -2100,17 +1606,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Solicita el beneficio con tu App Entel en caja",
+   "como_usar": "Muestra tu descuento activado en la App Entel al comprar.",
    "modo": [
     "presencial",
     "app"
    ],
    "tarjetas_ids": [],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "castano"
   },
   {
    "id": "ent-central-55-126",
@@ -2119,7 +1626,7 @@
    "categoria": "rest",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "Descuento en el total de tu boleta martes, miércoles y domingos.",
+   "detalle": "20% dcto. en el total de tu boleta martes, miércoles y domingos.",
    "dias": [
     1,
     2,
@@ -2127,7 +1634,7 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2135,11 +1642,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Muestra el cupón en la App Entel al pagar en el local",
+   "como_usar": "Presenta el beneficio de la App Entel al pedir la cuenta.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
@@ -2154,13 +1661,13 @@
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento en todo el menú solo los miércoles.",
+   "detalle": "30% dcto en todo el menú solo los miércoles.",
    "dias": [
     2
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -2253,17 +1760,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Activa tu cupón en la App Entel y preséntalo en caja",
+   "como_usar": "Muestra tu cupón en la App Entel al pagar en caja.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "doggis"
   },
   {
    "id": "ent-domino-s-pizza-6",
@@ -2294,8 +1802,8 @@
    "estado": "activo",
    "primer_visto": "2026-12-19",
    "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper"
   },
   {
@@ -2305,13 +1813,13 @@
    "categoria": "comida",
    "descuento": "40%",
    "descuento_valor": 40,
-   "detalle": "40% de descuento los domingos con el Club Entel.",
+   "detalle": "40% dcto. los domingos con el Club Entel.",
    "dias": [
     6
    ],
-   "tarjetas": "Cliente Entel",
+   "tarjetas": "",
    "tope": null,
-   "canal": null,
+   "canal": "App",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2319,30 +1827,31 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
+   "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "",
+   "como_usar": "Obtén tu código en la App Entel y aplícalo en tu compra.",
    "tarjetas_ids": [],
    "modo": [
-    "presencial"
-   ]
+    "app"
+   ],
+   "seccion": "Comida"
   },
   {
    "id": "ent-dunkin-3",
    "proveedor": "ent",
-   "comercio": "Dunkin'",
+   "comercio": "Dunkin",
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento en el total de tu boleta todos los jueves.",
+   "detalle": "Obtén un 30% dcto. todos los jueves en el total de tu boleta.",
    "dias": [
     3
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -2435,17 +1944,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Obtén el cupón en la App Entel y preséntalo en caja al momento de pagar",
+   "como_usar": "Activa el beneficio en la App Entel y muéstralo en caja.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "dunkin"
   },
   {
    "id": "ent-el-cafe-rosa-013",
@@ -2454,7 +1964,7 @@
    "categoria": "rest",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "Descuento en el total de tu boleta lunes, martes y jueves.",
+   "detalle": "25% dcto en el total de tu boleta lunes, martes y jueves.",
    "dias": [
     0,
     1,
@@ -2462,7 +1972,7 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2470,17 +1980,53 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Presenta el cupón desde la App Entel al momento de pagar",
+   "como_usar": "Muestra tu cupón activado desde la App Entel.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
    "seccion": "Comida"
+  },
+  {
+   "id": "ent-entrelagos-0136",
+   "proveedor": "ent",
+   "comercio": "Entrelagos",
+   "categoria": "comida",
+   "descuento": "25%",
+   "descuento_valor": 25,
+   "detalle": "25% dcto. lunes, martes, jueves y domingo.",
+   "como_usar": "Presenta tu cupón desde la App Entel.",
+   "dias": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "tarjetas": "",
+   "tarjetas_ids": [],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "seccion": "Comida",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.entel.cl/beneficios",
+   "estado": "activo",
+   "primer_visto": "2026-12-21",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
+   "ausencias": 0,
+   "origen": "scraper"
   },
   {
    "id": "ent-entrelagos-diario",
@@ -2510,8 +2056,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper",
    "como_usar": "Ingresa el cupón de descuento obtenido en la App Entel al comprar en su tienda online",
    "modo": [
@@ -2528,14 +2074,14 @@
    "categoria": "rest",
    "descuento": "35%",
    "descuento_valor": 35,
-   "detalle": "Descuento en la barra los días lunes y martes.",
+   "detalle": "35% de descuento en la barra los días lunes y martes.",
    "dias": [
     0,
     1
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2543,11 +2089,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Muestra tu beneficio desde la App Entel en el local",
+   "como_usar": "Muestra tu beneficio en la App Entel.",
    "modo": [
     "presencial",
     "app"
@@ -2562,7 +2108,7 @@
    "categoria": "compras",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "Descuento durante octubre, noviembre y diciembre.",
+   "detalle": "20% dcto. durante octubre, noviembre y diciembre.",
    "dias": [
     0,
     1,
@@ -2574,23 +2120,22 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": null,
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": null,
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Aplica o presenta tu cupón de la App Entel",
+   "como_usar": "Muestra tu beneficio activado en la App Entel.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
-    "online",
     "app"
    ],
    "seccion": "Comida"
@@ -2599,10 +2144,10 @@
    "id": "ent-green-lab-01256",
    "proveedor": "ent",
    "comercio": "Green Lab",
-   "categoria": "comida",
+   "categoria": "rest",
    "descuento": "15%",
    "descuento_valor": 15,
-   "detalle": "Descuento aplicable de sábado a miércoles.",
+   "detalle": "15% dcto de sábado a miércoles.",
    "dias": [
     0,
     1,
@@ -2612,7 +2157,7 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2620,11 +2165,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Muestra el beneficio desde tu App Entel",
+   "como_usar": "Presenta el cupón activado desde la App Entel.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
@@ -2639,13 +2184,13 @@
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento en todo el menú solo los días jueves.",
+   "detalle": "30% Descuento en todo el menú solo los jueves.",
    "dias": [
     3
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2653,17 +2198,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Presenta el cupón desde tu App Entel en caja",
+   "como_usar": "Muestra el cupón desde la App Entel en caja.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "juan-maestro"
   },
   {
    "id": "ent-just-burger-0136",
@@ -2726,8 +2272,8 @@
    "estado": "activo",
    "primer_visto": "2026-11-16",
    "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
-   "ausencias": 0,
+   "verificado": null,
+   "ausencias": 1,
    "origen": "scraper",
    "como_usar": "Presenta el beneficio desde la App Entel",
    "tarjetas_ids": [],
@@ -2738,13 +2284,46 @@
    "seccion": "Comida"
   },
   {
+   "id": "ent-just-burger-2",
+   "proveedor": "ent",
+   "comercio": "Just Burger",
+   "categoria": "rest",
+   "descuento": "25%",
+   "descuento_valor": 25,
+   "detalle": "25% dcto los días miércoles.",
+   "como_usar": "Muestra el cupón de la App Entel al momento de comprar.",
+   "dias": [
+    2
+   ],
+   "tarjetas": "",
+   "tarjetas_ids": [],
+   "tope": null,
+   "canal": "Presencial",
+   "modo": [
+    "presencial",
+    "app"
+   ],
+   "seccion": "Comida",
+   "cadena": true,
+   "direcciones": [],
+   "ubicaciones": [],
+   "vigencia_hasta": null,
+   "fuente": "https://www.entel.cl/beneficios",
+   "estado": "activo",
+   "primer_visto": "2026-12-21",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
+   "ausencias": 0,
+   "origen": "scraper"
+  },
+  {
    "id": "ent-la-barra-de-ccu-diario",
    "proveedor": "ent",
    "comercio": "La Barra de CCU",
    "categoria": "compras",
    "descuento": "$7.000",
    "descuento_valor": null,
-   "detalle": "Descuento en compras desde $35.000.",
+   "detalle": "$7.000 de dcto. en compras desde $35.000.",
    "dias": [
     0,
     1,
@@ -2764,13 +2343,14 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Ingresa el cupón de descuento al comprar en La Barra CCU",
+   "como_usar": "Obtén el cupón en la App Entel e ingrésalo en tu compra web.",
    "modo": [
-    "online"
+    "online",
+    "app"
    ],
    "tarjetas_ids": [],
    "seccion": "Comida"
@@ -2782,7 +2362,7 @@
    "categoria": "rest",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "Descuento en la carta, todos los días.",
+   "detalle": "25% dcto. en la carta, todos los días.",
    "dias": [
     0,
     1,
@@ -2794,7 +2374,7 @@
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2802,17 +2382,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Presenta el beneficio de tu App Entel en el restaurante",
+   "como_usar": "Muestra tu beneficio desde la App Entel en el restaurante.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "majestic"
   },
   {
    "id": "ent-oakberry-12",
@@ -2821,14 +2402,14 @@
    "categoria": "comida",
    "descuento": "20%",
    "descuento_valor": 20,
-   "detalle": "Descuento los martes y miércoles con el Club Entel.",
+   "detalle": "20% dcto. los martes y miércoles con el Club Entel.",
    "dias": [
     1,
     2
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -2886,26 +2467,27 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Presenta tu cupón de la App Entel al comprar en el local",
+   "como_usar": "Muestra tu cupón activado desde la App Entel.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "oakberry"
   },
   {
    "id": "ent-papa-johns-diario",
    "proveedor": "ent",
    "comercio": "Papa Johns",
    "categoria": "comida",
-   "descuento": "25%",
-   "descuento_valor": 25,
-   "detalle": "25% de descuento en el total de la boleta.",
+   "descuento": "Promo imperdible",
+   "descuento_valor": null,
+   "detalle": "Consigue tu promo imperdible con el Club Entel.",
    "dias": [
     0,
     1,
@@ -2915,9 +2497,9 @@
     5,
     6
    ],
-   "tarjetas": "Cliente Entel",
+   "tarjetas": "",
    "tope": null,
-   "canal": null,
+   "canal": "App",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2925,31 +2507,32 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
+   "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "",
+   "como_usar": "Accede a la promoción desde la App Entel.",
    "tarjetas_ids": [],
    "modo": [
-    "presencial"
-   ]
+    "app"
+   ],
+   "seccion": "Comida"
   },
   {
    "id": "ent-roof-burger-03",
    "proveedor": "ent",
    "comercio": "Roof Burger",
-   "categoria": "comida",
+   "categoria": "rest",
    "descuento": "25%",
    "descuento_valor": 25,
-   "detalle": "Descuento en el total de tu boleta lunes y jueves.",
+   "detalle": "25% dcto en el total de tu boleta lunes y jueves.",
    "dias": [
     0,
     3
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [],
@@ -2957,11 +2540,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Muestra tu beneficio en la App Entel en el local",
+   "como_usar": "Presenta tu cupón desde la App Entel en el local.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
@@ -2976,14 +2559,14 @@
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento en bebidas martes y miércoles.",
+   "detalle": "30% dcto. en bebidas martes y miércoles.",
    "dias": [
     1,
     2
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -3076,11 +2659,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Obtén el beneficio desde la App Entel y preséntalo al pagar",
+   "como_usar": "Activa el cupón en la App Entel y muéstralo en caja.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
@@ -3095,13 +2678,13 @@
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento los martes en el total de la boleta.",
+   "detalle": "30% dcto. los martes en el total de la boleta.",
    "dias": [
     1
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -3194,17 +2777,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Muestra tu código o cupón desde la App Entel en caja",
+   "como_usar": "Muestra tu cupón en la App Entel al momento de pagar.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "tarragona"
   },
   {
    "id": "ent-tommy-beans-1",
@@ -3213,13 +2797,13 @@
    "categoria": "comida",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento en todo el menú solo los martes.",
+   "detalle": "30% descuento en todo el menú solo los martes.",
    "dias": [
     1
    ],
    "tarjetas": "",
    "tope": null,
-   "canal": "Presencial / App",
+   "canal": "Presencial",
    "cadena": true,
    "direcciones": [],
    "ubicaciones": [
@@ -3256,17 +2840,18 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Activa el cupón en la App Entel y muéstralo en el local",
+   "como_usar": "Muestra tu cupón en la App Entel.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
     "app"
    ],
-   "seccion": "Comida"
+   "seccion": "Comida",
+   "sucursales_key": "tommy-beans"
   },
   {
    "id": "ent-vina-aromo-diario",
@@ -3275,7 +2860,7 @@
    "categoria": "compras",
    "descuento": "30%",
    "descuento_valor": 30,
-   "detalle": "Descuento online en aromostore.cl.",
+   "detalle": "30% dcto. online en aromostore.cl",
    "dias": [
     0,
     1,
@@ -3295,13 +2880,14 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Aplica el código de descuento en aromostore.cl",
+   "como_usar": "Ingresa el código promocional de la App Entel al comprar en aromostore.cl.",
    "modo": [
-    "online"
+    "online",
+    "app"
    ],
    "tarjetas_ids": [],
    "seccion": "Comida"
@@ -3311,10 +2897,10 @@
    "proveedor": "ent",
    "comercio": "Viña MontGras",
    "categoria": "compras",
-   "descuento": "20%",
+   "descuento": "hasta 20%",
    "descuento_valor": 20,
-   "detalle": "20% de descuento en compras online (y 15% en enoturismo).",
-   "como_usar": "Ingresa el código de descuento en la tienda online",
+   "detalle": "15% dcto. en enoturismo y 20% dcto. en compras online.",
+   "como_usar": "Activa tu cupón en la App Entel y úsalo al reservar o comprar online.",
    "dias": [
     0,
     1,
@@ -3329,7 +2915,8 @@
    "tope": null,
    "canal": "Online",
    "modo": [
-    "online"
+    "online",
+    "app"
    ],
    "seccion": "Comida",
    "cadena": false,
@@ -3339,29 +2926,25 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-12-19",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper"
   },
   {
-   "id": "ent-yogen-fruz-diario",
+   "id": "ent-yogurt-life-012",
    "proveedor": "ent",
-   "comercio": "Yogen Früz",
+   "comercio": "Yogurt Life",
    "categoria": "comida",
-   "descuento": "20%",
-   "descuento_valor": 20,
-   "detalle": "20% de descuento en tienda.",
+   "descuento": "25%",
+   "descuento_valor": 25,
+   "detalle": "25% dcto. en el total de tu boleta lunes, martes y miércoles.",
    "dias": [
     0,
     1,
-    2,
-    3,
-    4,
-    5,
-    6
+    2
    ],
-   "tarjetas": "Cliente Entel",
+   "tarjetas": "",
    "tope": null,
    "canal": "Presencial",
    "cadena": true,
@@ -3371,44 +2954,11 @@
    "fuente": "https://www.entel.cl/beneficios",
    "estado": "activo",
    "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-02",
-   "verificado": null,
-   "ausencias": 1,
-   "origen": "scraper",
-   "como_usar": "",
-   "modo": [
-    "presencial"
-   ],
-   "tarjetas_ids": []
-  },
-  {
-   "id": "ent-yogurt-life-012",
-   "proveedor": "ent",
-   "comercio": "Yogurt Life",
-   "categoria": "comida",
-   "descuento": "25%",
-   "descuento_valor": 25,
-   "detalle": "Descuento en el total de tu boleta lunes, martes y miércoles.",
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "tarjetas": "",
-   "tope": null,
-   "canal": "Presencial / App",
-   "cadena": true,
-   "direcciones": [],
-   "ubicaciones": [],
-   "vigencia_hasta": null,
-   "fuente": "https://www.entel.cl/beneficios",
-   "estado": "activo",
-   "primer_visto": "2026-11-16",
-   "ultimo_visto": "2026-12-19",
-   "verificado": "2026-12-19",
+   "ultimo_visto": "2026-12-21",
+   "verificado": "2026-12-21",
    "ausencias": 0,
    "origen": "scraper",
-   "como_usar": "Muestra el descuento desde tu App Entel en caja",
+   "como_usar": "Muestra tu cupón en la App Entel al comprar.",
    "tarjetas_ids": [],
    "modo": [
     "presencial",
@@ -3792,7 +3342,8 @@
     "presencial",
     "app"
    ],
-   "tarjetas_ids": []
+   "tarjetas_ids": [],
+   "sucursales_key": "doggis"
   },
   {
    "id": "fal-domino-s-pizza-2",
@@ -3887,7 +3438,8 @@
     "presencial",
     "online"
    ],
-   "tarjetas_ids": []
+   "tarjetas_ids": [],
+   "sucursales_key": "dunkin"
   },
   {
    "id": "fal-emporio-la-rosa-1",
@@ -3950,7 +3502,8 @@
     "presencial",
     "app"
    ],
-   "tarjetas_ids": []
+   "tarjetas_ids": [],
+   "sucursales_key": "juan-maestro"
   },
   {
    "id": "fal-juan-valdez-4",
@@ -4125,7 +3678,8 @@
     "presencial",
     "online"
    ],
-   "tarjetas_ids": []
+   "tarjetas_ids": [],
+   "sucursales_key": "le-vice"
   },
   {
    "id": "fal-leonidas-2",
@@ -4521,7 +4075,8 @@
     "presencial",
     "app"
    ],
-   "tarjetas_ids": []
+   "tarjetas_ids": [],
+   "sucursales_key": "tommy-beans"
   },
   {
    "id": "fal-velvet-bakery-2",

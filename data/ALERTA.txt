@@ -1,1 +1,1 @@
-Proveedores con 2+ corridas fallidas seguidas: bch (solo 0 beneficios (mínimo 3)), fal (cayó de 29 a 3 beneficios; se conservan los datos anteriores)
+Proveedores con 2+ corridas fallidas seguidas: bch (solo 0 beneficios (mínimo 3)), fal (ninguna página descargó (https://www.bancofalabella.cl/descuentos/otros: HTTP 403)), itau (solo 0 beneficios (mínimo 3))

@@ -1,6 +1,6 @@
 {
  "proveedor": "ent",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-21",
  "descarga": {
   "paginas": [
    {
@@ -36,7 +36,21 @@
     "ok": true,
     "tipo": "json",
     "seccion": "Tiendas",
-    "caracteres": 7589
+    "caracteres": 9061
+   },
+   {
+    "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Asset.php?Module=SI_6nAy63HGgIFck3X&Version=133&Q_ORIGIN=https://www.entel.cl&Q_CL",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Tiendas",
+    "caracteres": 5546
+   },
+   {
+    "url": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Asset.php?Module=CR_5ak1r7KOhkFNnds&Version=2&Q_InterceptID=SI_6nAy63HGgIFck3X&Q_O",
+    "ok": true,
+    "tipo": "json",
+    "seccion": "Tiendas",
+    "caracteres": 2349
    },
    {
     "url": "https://altiplano.entel.cl/api/content/spaces/transversales/types/configuracion-chat-conversacional/entries?locale=es&meta.slug=chat-sesion-",
@@ -48,7 +62,7 @@
   ],
   "secciones": {
    "Comida": "pestaña: 2732 caracteres, 0 respuestas JSON",
-   "Tiendas": "enlace: 5028 caracteres, 4 respuestas JSON"
+   "Tiendas": "enlace: 5028 caracteres, 6 respuestas JSON"
   },
   "avisos": [],
   "fichas_de_detalle": 24,
@@ -58,15 +72,15 @@
   "bloques": 3,
   "bloques_fallidos": 0,
   "errores_extractor": [],
-  "extraidos_brutos": 25
+  "extraidos_brutos": 28
  },
  "resultado": {
-  "beneficios": 25,
-  "fuera_de_categoria": 0,
+  "beneficios": 26,
+  "fuera_de_categoria": 1,
   "invalidos": 0,
   "por_categoria": {
-   "rest": 4,
-   "comida": 17,
+   "rest": 7,
+   "comida": 15,
    "compras": 4
   }
  }
